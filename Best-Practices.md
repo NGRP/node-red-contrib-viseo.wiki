@@ -2,6 +2,23 @@ Some Best Practices using VISEO Bot Framework
 
 # Using the Framework
 
+## Nodes
+
+### Input / Ouputs
+
+Nodes properties should be dynamic and set/get the data from the flow. Node Helper library provides `setByString()` and `getByString()` function to work with deep data.
+
+```
+  let property = helper.getByString(data, 'path.to[3].property', 'default')
+```
+
+Node `Message` from `BotBuilder` package has improved features (see m`arshall()`) :
+- search/replace all `message {with.properties} text` using `helper.resolve()`
+- translate all properties in curent bot language
+- use Mustache `some {{{mustach code}}} here`
+
+
+
 ## Scalability
 
 TBW.
@@ -18,9 +35,18 @@ NeDB Database file should be encrypted on the server to ensure security. Otherwi
 
 ### Files
 
-Do not serve "secret" files _as is_ from `webapp/static/`. You should instead generate tokenized filename and/or check is user is logged.
+Do not serve "secret" files _as is_ from `webapp/static/`. You should instead generate tokenized filename and/or check if user is logged.
 
 
 # Building a ChatBot 
+
+## Server
+
+In current version, only one BotBuilder server can be used for a given Node-RED instance.
+
+## Messages
+
+
+
 
 
