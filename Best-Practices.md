@@ -4,6 +4,15 @@ Some Best Practices using VISEO Bot Framework
 
 ## Nodes
 
+### Naming and Scope
+
+- All packages should be named `node-red-contrib-viseo-*` to scope and find libraries.
+- Packages should define a big features (like a MongoDB Node) or set of REST Services (like Microsoft Cognitive Services) 
+
+
+_The implementation between Microsoft Computer Vision and Microsoft LUIS is really close whereas Google Computer vision is far from Microsoft implementation. So `node-red-contrib-viseo-microsoft` and `node-red-contrib-viseo-google` is better than `node-red-contrib-viseo-computervision`_
+
+
 ### Input / Ouputs
 
 Nodes properties should be dynamic and set/get the data from the flow. Node Helper library provides `setByString()` and `getByString()` function to work with deep data.
