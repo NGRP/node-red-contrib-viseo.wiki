@@ -3,8 +3,8 @@
 ### Development
 
 - Any computer (Linux, Mac, PC) running NodeJS 
-- with few hundred Mb of Memory 
-- and few Gb of disk.
+- few hundred Mb of Memory 
+- few Gb of disk.
 
 A development environement like [Visual Studio Code](https://code.visualstudio.com/) and GIT should also be installed.
 
