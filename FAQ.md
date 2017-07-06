@@ -1,4 +1,4 @@
-## What is the standard configuration ?
+## Required Configuration ?
 
 ### Development
 
@@ -8,8 +8,24 @@
 
 A development environement like [Visual Studio Code](https://code.visualstudio.com/) and GIT should also be installed.
 
-### Production
+### Production VM
 - OS: Any Linux (Ubuntu 14)
 - Processor: 2 core (1 for NodeJS, 1 for monitoring)
 - Memory: 1.5Gb (the process use average 500Mb) 
 - Disk: 10Gb
+
+
+## Installation
+
+### Credential
+
+An SSH Access to VM is required in order to install the framework's components. 
+Project's lead MUST provides it's ssh public key to get that access.
+This [tutorial](https://help.ubuntu.com/community/SSH/OpenSSH/Keys ) describes steps to generate and install SSH keys. 
+
+### NodeJS
+
+
+
+
+
