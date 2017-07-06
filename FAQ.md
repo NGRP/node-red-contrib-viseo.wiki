@@ -1,4 +1,4 @@
-## Required Configuration ?
+## Required Configuration
 
 ### Development
 
@@ -21,7 +21,7 @@ A development environement like [Visual Studio Code](https://code.visualstudio.c
 
 An SSH Access to VM is required in order to install the framework's components. 
 Project's lead MUST provides it's ssh public key to get that access.
-This [tutorial](https://help.ubuntu.com/community/SSH/OpenSSH/Keys ) describes steps to generate and install SSH keys. Windows users should use Puttygen to generate their key pairs
+This [tutorial](https://help.ubuntu.com/community/SSH/OpenSSH/Keys ) describes steps to generate and install SSH keys. Windows users should use Puttygen to generate their key pairs.
 
 ### NodeJS
 
