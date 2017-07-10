@@ -40,7 +40,7 @@ You should also install [PM2](https://github.com/Unitech/pm2) to manage NodeJS p
 npm install -g pm2
 ```
 
-## Node-RED
+### Node-RED
 
 Install [Node-RED](https://nodered.org/docs/getting-started/installation)
 You could download the [latest build here](https://github.com/node-red/node-red/releases/latest).
@@ -52,7 +52,7 @@ mv node-red-{version} node-red
 cd node-red ; npm install
 ```
 
-## Modules
+### Modules
 
 Each module can be installed using `npm` command. 
 
@@ -60,7 +60,7 @@ Each module can be installed using `npm` command.
 npm install node-red-contrib-viseo-{filename}
 ```
 
-### Templates
+#### Templates
 
 Use this [Project Template](http://bot.viseo.io) to get started with a ChatBot
 
