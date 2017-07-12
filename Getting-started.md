@@ -173,7 +173,6 @@ vim start.sh
 ````
 Then run the script.
 ````
-cd ..
 bash start.sh
 ````
 
