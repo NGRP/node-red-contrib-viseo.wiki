@@ -20,6 +20,7 @@ npm install -g pm2
 
 ### NGINX (optional)
 Node-RED listens to port 1880 by default. If you need to, you can open ports 80 and 443 only and use nginx as a reverse proxy to Node-RED.
+
 If you do so, then you can also use nginx to serve your SSL certificates for the https access instead of Node-RED.
 
 On Ubuntu, you can easily install nginx with the following command lines:
@@ -58,7 +59,7 @@ npm install
 
 ### The framework
 
-The list of modules available in the framework are listed in the [template's](http://bot.viseo.io) `package.json`.
+The list of modules available in the framework are listed in the [template's](http://bot.viseo.io) `package.json` file.
 
 Install those modules:
 ```
@@ -69,12 +70,36 @@ npm install
 ## Configuration of the bot
 
 ### Configure Node-RED
-The file `data/node-red-config.js` is a copy of `settings.js` to manage custom configuration.
+In our template, the file `/data/node-red-config.js` is a copy of Node-RED's `settings.js` to manage custom configuration.
+It sets the following settings:
+* All critical files are in the `/data` directory. 
+* The flow and credentials are included in this directory
+* Any additional node-red-contrib module you would want to install in your project should be in the `/node-red-contrib` folder
 
-The template store all critical files in `/data` directory. 
+You **MUST** update [the password](http://nodered.org/docs/security) defined in this file.
 
-You MUST update [the password](http://nodered.org/docs/security) defined in the configuration file. 
-
+First create a new password with the `node-red-admin`commande line:
+```
+sudo npm install -g node-red-admin
+node-red-admin hash-pw
+```
+Copy the resulting hash.
+Then edit your `node-red-config.js` file:
+```
+cd data
+vim /node-red-config.js
+```
+Search for the following line, change the username and paste the password:
+```
+adminAuth: {
+    type: "credentials",
+    users: [{
+        username: "demo",
+        password: "new password hash", 
+        permissions: "*"
+    }]
+},
+```
 ### Configure NGINX
 
 ## Running the bot
