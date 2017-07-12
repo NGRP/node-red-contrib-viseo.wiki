@@ -1,6 +1,6 @@
 ## [Overview](Home)
 ## [Getting started](Getting%20started)
-### Installation
+### [Installation](Getting%20started#installation)
 ### Running your project
 ## Best pratices
 ## FAQ
