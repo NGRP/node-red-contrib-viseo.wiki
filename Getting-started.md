@@ -88,7 +88,7 @@ Copy the resulting hash.
 Then edit your `node-red-config.js` file:
 ```
 cd data
-vim /node-red-config.js
+vim node-red-config.js
 ```
 Search for the following lines, change the username and paste the password:
 ```
