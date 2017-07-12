@@ -1,4 +1,4 @@
-## [Overview](Home)
+## [[ Overview | Home ]]
 ## [[ Getting started | Getting started ]]
 #### [[ Installation | Getting started#installation ]]
 #### [[ Configuration | Getting started#configuration-of-the-bot ]]
