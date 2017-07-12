@@ -102,7 +102,7 @@ adminAuth: {
 },
 ```
 
-If you '''don't''' use nginx to serve your certification files and rely on Node-RED to do it, then you should also change the `https` setting in this file.
+If you **don't** use nginx to serve your certification files and rely on Node-RED to do it, then you should also change the `https` setting in this file.
 
 ### Configure NGINX (optional)
 If you have installed nginx, it is now time to configure it.
