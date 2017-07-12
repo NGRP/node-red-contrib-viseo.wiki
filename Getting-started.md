@@ -19,9 +19,12 @@ npm install -g pm2
 ```
 
 ### NGINX
+Node-RED listens to a specific port, so we use [nginx](https://nginx.org/en/) as a reverse proxy to Node-RED as well as to serve our SSL certificates for the https access.
 
-https://nginx.org/en/
-
+```
+sudo apt-get update
+sudo apt-get install nginx
+```
 ### Your bot
 We provide a [template](http://bot.viseo.io) to easily get started with a Chat bot project with our Framework.
 
