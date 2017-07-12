@@ -25,6 +25,7 @@ Windows users need to use Puttygen to generate their key pairs.
 You can use [Cerbot](https://certbot.eff.org) to automatically generate your SSL certificates.
 
 The tutorial to do so is [here](https://certbot.eff.org/#ubuntutrusty-nginx).
+
 We advise you to choose the `certonly` option at launch and manually add the following lines to your nginx `server` configuration:
 ````
 location '/.well-known/acme-challenge' {
