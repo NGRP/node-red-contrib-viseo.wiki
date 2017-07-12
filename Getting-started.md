@@ -156,7 +156,7 @@ sudo ln -s /etc/nginx/site-available/mydomain.com /etc/nginx/site-enabled/
 sudo service nginx restart
 ```
 
-## Running your bot
+## Running the bot
 This command line is improved to be used with PM2 in `start.sh` and `start.bat`
 
 ````
