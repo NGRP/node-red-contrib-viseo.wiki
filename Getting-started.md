@@ -12,7 +12,7 @@ We recommend using NVM so that node is tied to your user privileges thus prevent
 
 
 ### PM2
-We also strongly recommend you install [PM2](https://github.com/Unitech/pm2) to manage your NodeJS processes.
+We also strongly recommend you install [PM2](https://github.com/Unitech/pm2) to manage your NodeJS processes. It will among other things restart your processes if they crash.
 
 ```
 npm install -g pm2
@@ -158,3 +158,8 @@ sudo service nginx restart
 
 ## Running the bot
 This command line is improved to be used with PM2 in `start.sh` and `start.bat`
+
+````
+cd ..
+bash start.sh
+````
