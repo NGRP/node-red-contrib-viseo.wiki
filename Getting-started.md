@@ -59,7 +59,7 @@ npm install
 
 ### The framework
 
-The list of modules available in the framework are listed in the [template's](http://bot.viseo.io) `package.json` file.
+The modules available in the framework are listed in the [template's](http://bot.viseo.io) `package.json` file.
 
 Install those modules:
 ```
