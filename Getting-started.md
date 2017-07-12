@@ -35,7 +35,7 @@ We provide a [template](http://bot.viseo.io) to easily get started with a Chat b
 ```
 wget https://github.com/NGRP/node-red-viseo-bot/archive/master.zip
 unzip master.zip
-mv master {mybot}
+mv node-red-viseo-bot-master {mybot}
 ```
 
 ### Node-RED
