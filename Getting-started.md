@@ -102,8 +102,13 @@ adminAuth: {
 },
 ```
 
-If you **don't** use nginx to serve your certification files and rely on Node-RED to do it, then you should also change the `https` setting in this file.
-
+If you **don't** use nginx to serve your certification files and rely on Node-RED to do it, then you should also change the `https` setting in this file and uncomment the following lines:
+```
+    //https: {
+    //    key: fs.readFileSync('privatekey.pem'),
+    //    cert: fs.readFileSync('certificate.pem')
+    //},
+```
 ### Configure NGINX (optional)
 If you have installed nginx, it is now time to configure it.
 ```
