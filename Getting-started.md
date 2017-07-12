@@ -123,10 +123,12 @@ If an error occurred, use the command line `pm2 log` for more information.
 
 ## Monitoring
 
-ChatBot monitoring can be performed using SaaS monitoring provided 
-- by Cloud IaaS (Azure, AWS, Google) 
-- by NLP services
-- by 3rd party APIs
+Chatbots projects required lots of iterations to grow and provides a better business value. IT and Business monitoring are tools to provides insights to Application Management Team that will grow the bot.
+
+The framework relies to online services that already provide metrics.
+- Cloud IaaS (Azure, AWS, Google) 
+- NLP services
+- 3rd party APIs
 
 [Keymetrics](https://keymetrics.io/) can be use to monitor the NodeJS process itself.
 
@@ -137,6 +139,9 @@ For business monitoring, the framework provides nodes to log events to Facebook 
 [Keymetrics](https://keymetrics.io/) is built on top of PM2 an advanced process manager designed for Node.js applications. 
 It provides a real-time dashboard to monitor ChatBot Server.
 
+```
+pm2 link [private_key] [public_key]
+```
 
 
 ## NGINX (optional)
