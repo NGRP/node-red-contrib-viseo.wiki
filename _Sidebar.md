@@ -1,6 +1,6 @@
-# Overview
-# Getting started
-## Installation
-## Running your project
-# Best pratices
-# FAQ
+## Overview
+## Getting started
+### Installation
+### Running your project
+## Best pratices
+## FAQ
