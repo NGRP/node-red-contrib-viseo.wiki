@@ -45,7 +45,7 @@ You can find the [latest version here](https://github.com/node-red/node-red/rele
 
 Download the source code:
 ```
-cd mybot/node-red
+cd {mybot}/node-red
 wget https://github.com/node-red/node-red/releases/download/{version}/node-red-{version}.zip
 unzip node-red-{version}.zip
 ln -s node-red-{version} node-red-current
