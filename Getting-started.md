@@ -8,10 +8,11 @@ Use [NVM](https://github.com/creationix/nvm) to get a proper NodeJS installation
 wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.32.0/install.sh | bash
 nvm install 6
 ```
+We recommend using NVM so that node is tied to your user privileges thus preventing any security issues resulting from the use of the root user (or sudo). 
 
-Using NVM, the installed Node will be tied to user credential. This will prevent security issues with sudo.
 
-You should also install [PM2](https://github.com/Unitech/pm2) to manage NodeJS process.
+### PM2
+We also strongly recommend you install [PM2](https://github.com/Unitech/pm2) to manage your NodeJS processes.
 
 ```
 npm install -g pm2
