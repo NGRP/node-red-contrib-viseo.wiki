@@ -1,4 +1,4 @@
-## [Overview](_Home)
+## [Overview](Home)
 ## Getting started
 ### Installation
 ### Running your project
