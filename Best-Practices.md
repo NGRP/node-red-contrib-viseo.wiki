@@ -55,7 +55,8 @@ In current version, only one BotBuilder server can be used for a given Node-RED 
 
 ## Messages
 
-
-
+# Work processes
+## Multi-user editing in Node-RED
+## Versioning
 
 
