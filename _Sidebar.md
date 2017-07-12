@@ -1,9 +1,10 @@
 ## [Overview](Home)
-## [Getting started](Getting%20started)
-#### [Installation](Getting%20started#installation)
-#### [Configuration](Getting%20started#configuration-of-the-bot)
-#### [Running](Getting-started#running-your-bot)
-## [Best practices](Best%20practices)
-#### [Using the framework](Best%20practices#using-the-framework)
-#### [Building a chatbot](Best%20practices#building-a-chatbot)
-## [FAQ](FAQ)
+## [[ Getting started | Getting started ]]
+#### [[ Installation | Getting started#installation ]]
+#### [[ Configuration | Getting started#configuration-of-the-bot ]]
+#### [[ Running | Getting started#running-your-bot ]]
+## [[ Best practices | Best practices ]]
+#### [[ Using the framework | Best practices#using-the-framework ]]
+#### [[ Building a chatbot | Best practices#building-a-chatbot ]]
+#### [[ Work processes | Best practices#work-processes ]]
+## [[ FAQ | FAQ ]]
