@@ -18,53 +18,58 @@ We also strongly recommend you install [PM2](https://github.com/Unitech/pm2) to 
 npm install -g pm2
 ```
 
+### NGINX
+
+https://nginx.org/en/
+
+### Your bot
+We provide a [template](http://bot.viseo.io) to easily get started with a Chat bot project with our Framework.
+
+```
+wget https://github.com/NGRP/node-red-viseo-bot/archive/master.zip
+unzip master.zip
+mv master {mybot}
+```
+
 ### Node-RED
 
 Install [Node-RED](https://nodered.org/docs/getting-started/installation)
-You could download the [latest build here](https://github.com/node-red/node-red/releases/latest).
+You can find the [latest version here](https://github.com/node-red/node-red/releases/latest).
 
+Download the source code:
 ```
+cd mybot/node-red
 wget https://github.com/node-red/node-red/releases/download/{version}/node-red-{version}.zip
 unzip node-red-{version}.zip
-mv node-red-{version} node-red
-cd node-red ; npm install
+ln -s node-red-{version} node-red-current
 ```
 
-### Modules
-
-Each module can be installed using `npm` command. 
-
+Install Node-RED:
 ```
-npm install node-red-contrib-viseo-{filename}
+cd node-red-current
+npm install
 ```
 
-#### Templates
+### The framework
 
-Use this [Project Template](http://bot.viseo.io) to get started with a ChatBot
+The list of modules available in the framework are listed in the [template's](http://bot.viseo.io) `package.json`.
 
+Install those modules:
 ```
-git clone https://github.com/NGRP/node-red-viseo-bot.git directory
-```
-
-### Start Node-RED
-
-Start [Node-RED](https://nodered.org/docs/getting-started/running) with a predefined configuration file
-
-```
-node node-red/red.js
+cd ../..
+npm install
 ```
 
-The template store all critical files in `/data` directory. 
+## Configuration of the bot
+
+### Configure Node-RED
 The file `data/node-red-config.js` is a copy of `settings.js` to manage custom configuration.
 
-```
-node node-red/red.js -s data/node-red-config.js
-```
-
-This command line is improved to be used with PM2 in `start.sh` and `start.bat`
+The template store all critical files in `/data` directory. 
 
 You MUST update [the password](http://nodered.org/docs/security) defined in the configuration file. 
 
-## Architecture
+### Configure NGINX
 
-### Git architecture
+## Running the bot
+This command line is improved to be used with PM2 in `start.sh` and `start.bat`
