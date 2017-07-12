@@ -18,13 +18,16 @@ We also strongly recommend you install [PM2](https://github.com/Unitech/pm2) to 
 npm install -g pm2
 ```
 
-### NGINX
-Node-RED listens to a specific port, so we use [nginx](https://nginx.org/en/) as a reverse proxy to Node-RED as well as to serve our SSL certificates for the https access.
+### NGINX (optional)
+Node-RED listens to port 1880 by default. If you need to, you can open ports 80 and 443 only and use nginx as a reverse proxy to Node-RED.
+If you do so, then you can also use nginx to serve your SSL certificates for the https access instead of Node-RED.
 
+On Ubuntu, you can easily install nginx with the following command lines:
 ```
 sudo apt-get update
 sudo apt-get install nginx
 ```
+
 ### Your bot
 We provide a [template](http://bot.viseo.io) to easily get started with a Chat bot project with our Framework.
 
