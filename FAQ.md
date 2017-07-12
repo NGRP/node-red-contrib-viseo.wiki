@@ -6,7 +6,7 @@
 - few hundred Mb of Memory 
 - few Gb of disk.
 
-A development environement like [Visual Studio Code](https://code.visualstudio.com/) and GIT should also be installed.
+A development environment like [Visual Studio Code](https://code.visualstudio.com/) and GIT should also be installed.
 
 ### Production VM
 - OS: Any Linux (Ubuntu 14)
