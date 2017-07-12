@@ -12,7 +12,7 @@ We recommend using NVM so that node is tied to your user privileges thus prevent
 
 
 ### PM2
-We also strongly recommend you install [PM2](https://github.com/Unitech/pm2) to manage your NodeJS processes. It will among other things restart your processes if they crash.
+We also strongly recommend you install [PM2](https://github.com/Unitech/pm2) to manage your NodeJS processes. It will restart your processes if they crash.
 
 ```
 npm install -g pm2
