@@ -14,11 +14,21 @@ A development environement like [Visual Studio Code](https://code.visualstudio.c
 - Memory: 1.5Gb (the process use average 500Mb) 
 - Disk: 10Gb
 
-## Credentials
+## Installation access
+To install the framework in a preproduction/production environment you need SSH access to that environment.
+Any person who wishes to install the framework needs to provide his ssh public key to get that access.
+This [tutorial](https://help.ubuntu.com/community/SSH/OpenSSH/Keys ) describes steps to generate and install SSH keys. 
 
-An SSH Access to VM is required in order to install the framework's components. 
-Project's lead MUST provides it's ssh public key to get that access.
-This [tutorial](https://help.ubuntu.com/community/SSH/OpenSSH/Keys ) describes steps to generate and install SSH keys. Windows users should use Puttygen to generate their key pairs.
+Windows users need to use Puttygen to generate their key pairs.
 
+## SSL Certificates
+You can use [Cerbot](https://certbot.eff.org) to automatically generate your SSL certificates.
 
+The tutorial to do so is [here](https://certbot.eff.org/#ubuntutrusty-nginx).
+We advise you to choose the `certonly` option at launch and manually add the following lines to your nginx `server` configuration:
+````
+location '/.well-known/acme-challenge' {
+    root /var/www/html;
+}
+````
 
