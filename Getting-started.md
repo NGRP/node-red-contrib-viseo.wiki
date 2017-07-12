@@ -101,7 +101,66 @@ adminAuth: {
     }]
 },
 ```
-### Configure NGINX
+### Configure NGINX (optional)
+If you have installed nginx, it is now time to configure it.
+```
+sudo vim /etc/nginx/site-available/mydomain.com
+```
+
+Add the following lines to the file:
+```
+server {
+    #only ports 80 and 443 are open
+    listen 80;
+    listen 443 ssl http2;
+
+    #server name
+    server_name mydomain.com;
+
+    # serve SSL certificates
+    ssl_certificate /pathtocertificates/fullchain.pem;
+    ssl_certificate_key /pathtocertificates/privkey.pem;
+    ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
+    ssl_ciphers EECDH+AES128:RSA+AES128:EECDH+AES256:RSA+AES256:EECDH+3DES:RSA+3DES:!MD5;
+    ssl_prefer_server_ciphers On;
+    ssl_session_cache shared:SSL:128m;
+    ssl_stapling on;
+    ssl_stapling_verify on;
+
+    resolver 8.8.8.8;
+
+    location / {
+
+        #redirect any request on http to https
+        if ($scheme = http) {
+            return 301 https://$server_name$request_uri;
+        }
+
+        #pass https requests to node-red
+        proxy_pass http://localhost:1880;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_http_version 1.1;
+
+        #ensures node-red's websockets will work
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+    }
+
+}
+````
+Note that you can use a service like Letsencrypt to generate automatically your SSL certificate. If you do, then add to your server configuration the following lines:
+```
+    location '/.well-known/acme-challenge' {
+        root /var/www/html;
+    }
+``` 
+
+Enable the configuration and restart nginx.
+```
+sudo ln -s /etc/nginx/site-available/mydomain.com /etc/nginx/site-enabled/
+sudo service nginx restart
+```
 
 ## Running the bot
 This command line is improved to be used with PM2 in `start.sh` and `start.bat`
