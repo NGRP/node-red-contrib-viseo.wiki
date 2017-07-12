@@ -76,6 +76,7 @@ It sets the following settings:
 * The flow and credentials are included in this directory
 * Any additional node-red-contrib module you would want to install in your project should be in the `/node-red-contrib` folder
 
+
 You **MUST** update [the password](http://nodered.org/docs/security) defined in this file.
 
 First create a new password with the `node-red-admin`commande line:
