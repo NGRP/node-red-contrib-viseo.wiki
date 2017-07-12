@@ -21,7 +21,7 @@ Nodes properties should be dynamic and set/get the data from the flow. Node Help
   let property = helper.getByString(data, 'path.to[3].property', 'default')
 ```
 
-Node `Message` from `BotBuilder` package has improved features (see m`arshall()`) :
+Node `Message` from `BotBuilder` package has improved features (see `marshall()`) :
 - search/replace all `message {with.properties} text` using `helper.resolve()`
 - translate all properties in curent bot language
 - use Mustache `some {{{mustach code}}} here`
