@@ -100,10 +100,12 @@ If you **don't** use nginx to serve your certification files and rely on Node-RE
 ```
 
 
-## Running your bot
-You'll find in the template 2 scripts which use PM2 to launch the bot: `start.sh` and `start.bat`
+## Running
 
-Start by editing the bot and set your own app name. If your server is hosting several Chat bot projects, then you must also change the port number and apply the same change in your nginx configuration if applicable.
+The template contains 2 scripts which use PM2 to launch the bot: `start.sh` and `start.bat`
+
+Edit the bot and set your own app name. If your server is hosting several ChatBot projects, then you must also change the port number and apply the same change in your nginx configuration if applicable.
+
 ````
 vim start.sh
 ````
