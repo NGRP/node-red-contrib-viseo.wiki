@@ -167,7 +167,7 @@ sudo service nginx restart
 ## Running your bot
 You'll find in the template 2 scripts which use PM2 to launch the bot: `start.sh` and `start.bat`
 
-Start by editing the bot and set your own app name.
+Start by editing the bot and set your own app name. If your server is hosting several Chat bot projects, then you must change the port number and apply the same change in your nginx configuration if applicable.
 ````
 vim start.sh
 ````
