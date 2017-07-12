@@ -125,14 +125,14 @@ If an error occurred, use the command line `pm2 log` for more information.
 
 Chatbots projects required lots of iterations to grow and provides a better business value. IT and Business monitoring are tools to provides insights to Application Management Team that will grow the bot.
 
-The framework relies to online services that already provide metrics.
+The framework relies on online services that already provide metrics:
 - Cloud IaaS (Azure, AWS, Google) 
 - NLP services
 - 3rd party APIs
 
 [Keymetrics](https://keymetrics.io/) can be use to monitor the NodeJS process itself.
 
-For business monitoring, the framework provides nodes to log events to Facebook Analytics, Logstach, Azure App Insight, Simple Log File, etc ...
+For business monitoring, the framework also provides nodes to log events to Facebook Analytics, Logstach, Azure App Insight, Simple Log File, etc ... that should be added to Node-RED flow.
 
 ### Keymetrics
 
