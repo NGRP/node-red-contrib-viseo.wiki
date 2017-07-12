@@ -2,7 +2,7 @@
 ## [Getting started](Getting%20started)
 ### [Installation](Getting%20started#installation)
 ### [Configuration](Getting%20started#configuration-of-the-bot)
-### [Running the bot](Getting%20started#running-the-bot)
+### [Running the bot](Getting-started#running-your-bot)
 ## [Best practices](Best%20practices)
 ### [Using the framework](Best%20practices#using-the-framework)
 ### [Building a chatbot](Best%20practices#building-a-chatbot)
