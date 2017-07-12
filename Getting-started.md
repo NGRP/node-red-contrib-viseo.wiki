@@ -149,12 +149,6 @@ server {
 
 }
 ````
-Note that you can use a service like Letsencrypt to generate automatically your SSL certificate. If you do, then add to your server configuration the following lines:
-```
-    location '/.well-known/acme-challenge' {
-        root /var/www/html;
-    }
-``` 
 
 Enable the configuration and restart nginx.
 ```
