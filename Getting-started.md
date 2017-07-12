@@ -18,17 +18,6 @@ We also strongly recommend you install [PM2](https://github.com/Unitech/pm2) to 
 npm install -g pm2
 ```
 
-### NGINX (optional)
-Node-RED listens to port 1880 by default. If you need to, you can open ports 80 and 443 only and use nginx as a reverse proxy to Node-RED.
-
-If you do so, then you can also use nginx to serve your SSL certificates for the https access instead of Node-RED.
-
-On Ubuntu, you can easily install nginx with the following command lines:
-```
-sudo apt-get update
-sudo apt-get install nginx
-```
-
 ### Your bot
 We provide a [template](http://bot.viseo.io) to easily get started with a Chat bot project with our Framework.
 
@@ -109,7 +98,44 @@ If you **don't** use nginx to serve your certification files and rely on Node-RE
     //    cert: fs.readFileSync('certificate.pem')
     //},
 ```
-### Configure NGINX (optional)
+
+
+## Running your bot
+You'll find in the template 2 scripts which use PM2 to launch the bot: `start.sh` and `start.bat`
+
+Start by editing the bot and set your own app name. If your server is hosting several Chat bot projects, then you must also change the port number and apply the same change in your nginx configuration if applicable.
+````
+vim start.sh
+````
+Then run the script.
+````
+bash start.sh
+````
+
+Check that the app is launched:
+```
+pm2 list
+```
+If an error occurred, use the command line `pm2 log` for more information.
+
+
+
+## NGINX (optional)
+
+### Installation
+
+Node-RED listens to port 1880 by default. If you need to, you can open ports 80 and 443 only and use nginx as a reverse proxy to Node-RED.
+
+If you do so, then you can also use nginx to serve your SSL certificates for the https access instead of Node-RED.
+
+On Ubuntu, you can easily install nginx with the following command lines:
+```
+sudo apt-get update
+sudo apt-get install nginx
+```
+
+### Configuration
+
 If you have installed nginx, it is now time to configure it.
 ```
 sudo vim /etc/nginx/site-available/mydomain.com
@@ -164,20 +190,5 @@ sudo ln -s /etc/nginx/site-available/mydomain.com /etc/nginx/site-enabled/
 sudo service nginx restart
 ```
 
-## Running your bot
-You'll find in the template 2 scripts which use PM2 to launch the bot: `start.sh` and `start.bat`
 
-Start by editing the bot and set your own app name. If your server is hosting several Chat bot projects, then you must also change the port number and apply the same change in your nginx configuration if applicable.
-````
-vim start.sh
-````
-Then run the script.
-````
-bash start.sh
-````
 
-Check that the app is launched:
-```
-pm2 list
-```
-If an error occurred, use the command line `pm2 log` for more information.
