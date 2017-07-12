@@ -157,9 +157,20 @@ sudo service nginx restart
 ```
 
 ## Running your bot
-This command line is improved to be used with PM2 in `start.sh` and `start.bat`
+You'll find in the template 2 scripts which use PM2 to launch the bot: `start.sh` and `start.bat`
 
+Start by editing the bot and set your own app name.
+````
+vim start.sh
+````
+Then run the script.
 ````
 cd ..
 bash start.sh
 ````
+
+Check that the app is launched:
+```
+pm2 list
+```
+If an error occurred, use the command line `pm2 log` for more information.
