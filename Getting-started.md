@@ -79,7 +79,7 @@ It sets the following settings:
 
 You **MUST** update [the password](http://nodered.org/docs/security) defined in this file.
 
-First create a new password with the `node-red-admin`commande line:
+First create a new password with the `node-red-admin` command line:
 ```
 sudo npm install -g node-red-admin
 node-red-admin hash-pw
@@ -90,7 +90,7 @@ Then edit your `node-red-config.js` file:
 cd data
 vim /node-red-config.js
 ```
-Search for the following line, change the username and paste the password:
+Search for the following lines, change the username and paste the password:
 ```
 adminAuth: {
     type: "credentials",
