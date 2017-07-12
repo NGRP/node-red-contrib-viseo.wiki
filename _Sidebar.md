@@ -1,5 +1,5 @@
 ## [Overview](Home)
-## [Getting started](Getting_started)
+## [Getting started](Getting%20started)
 ### Installation
 ### Running your project
 ## Best pratices
