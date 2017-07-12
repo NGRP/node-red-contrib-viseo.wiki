@@ -56,7 +56,7 @@ cd ../..
 npm install
 ```
 
-## Configuration of the bot
+## Configuration
 
 ### Configure Node-RED
 In our template, the file `/data/node-red-config.js` is a copy of Node-RED's `settings.js` to manage custom configuration.
