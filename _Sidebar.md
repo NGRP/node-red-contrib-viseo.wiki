@@ -3,6 +3,7 @@
 ####  &nbsp;[[ Installation | Getting started#installation ]]
 #### [[ Configuration | Getting started#configuration ]]
 #### [[ Running | Getting started#running ]]
+#### [[ NGinx| Getting started#nginx-optional]]
 ## [[ Best practices | Best practices ]]
 ####  &nbsp;[[ Using the framework | Best practices#using-the-framework ]]
 #### [[ Building a chatbot | Best practices#building-a-chatbot ]]
