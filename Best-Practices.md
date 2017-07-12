@@ -44,7 +44,9 @@ NeDB Database file should be encrypted on the server to ensure security. Otherwi
 
 ### Files
 
-Do not serve "secret" files _as is_ from `webapp/static/`. You should instead generate tokenized filename and/or check if user is logged.
+Do not serve "secret" files _as is_ from `webapp/static/`. You should instead 
+- generate tokenized filename and/or check if user is logged.
+- or use cloud buckets like Amazon S3
 
 
 # Building a ChatBot 
