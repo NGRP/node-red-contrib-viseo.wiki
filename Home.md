@@ -1,5 +1,5 @@
 This project contains a set of Node-RED nodes OpenSourced by [VISEO](http://www.viseo.com/) to build Conversational Assistant. 
-- It is architectured on top of (Microsoft Bot Framework)[https://dev.botframework.com/] in order to connect to multiple channels. 
+- It is architectured on top of [Microsoft Bot Framework](https://dev.botframework.com/) in order to connect to multiple channels. 
 - New channels like WeChat, Google Home, Amazon Echo are also in the roadmap.
 
 ![Framework](https://github.com/NGRP/node-red-contrib-viseo/blob/master/doc/framework.png?raw=true)
