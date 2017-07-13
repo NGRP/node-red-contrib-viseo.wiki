@@ -49,6 +49,7 @@ Do not serve "secret" files _as is_ from `webapp/static/`. You should instead
 - or use cloud buckets like Amazon S3
 
 <a name="building-a-chatbot"/>
+
 # Building a ChatBot 
 
 ## Server
