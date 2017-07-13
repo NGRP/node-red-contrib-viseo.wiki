@@ -13,4 +13,7 @@ You can hand this responsability down to Node-RED by editing the template's `dat
 Note that if you do so, the nodejs user should have the permissions required to serve the certification files.
 
 If he doesn't, we recommend you use nginx as a reverse proxy who would serve the files.
- 
+
+
+## NGINX as a reverse proxy
+
