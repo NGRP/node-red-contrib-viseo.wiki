@@ -1,6 +1,6 @@
 ## [[Overview | Home ]]
 ## [[Getting started | Getting started ]]
-#### &nbsp;[[ Installation | Getting-started#installation ]]
+#### &nbsp;[[ Installation | Getting-started#user-content-installation ]]
 #### [[ Configuration | Getting-started#configuration ]]
 #### [[ Running | Getting-started#running ]]
 ## [[ Advanced usage | Advanced-usage ]]
@@ -9,6 +9,6 @@
 #### [[ Monitoring | Advanced-usage#monitoring ]]
 ## [[ Best practices | Best practices ]]
 ####  &nbsp;[[ Using the framework | Best-practices#using-the-framework ]]
-#### [[ Building a chatbot | Best-practices#user-content-building-a-chatbot ]]
+#### [[ Building a chatbot | Best-practices#building-a-chatbot ]]
 #### [ Work processes ](https://github.com/NGRP/node-red-contrib-viseo/wiki/Best-Practices#work-processes)
 ## [[ FAQ | FAQ ]]
