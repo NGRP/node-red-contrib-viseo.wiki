@@ -32,7 +32,7 @@ sudo apt-get install nginx
 
 ### Configuration
 
-If you have installed nginx, it is now time to configure it.
+It is now time to configure it.
 ```
 sudo vim /etc/nginx/site-available/mydomain.com
 ```
@@ -89,22 +89,32 @@ sudo service nginx restart
 
 ## Monitoring 
 
-Chatbots projects required lots of iterations to grow and provides a better business value. IT and Business monitoring are tools to provides insights to Application Management Team that will grow the bot.
+In order to improve your Chatbot's business value and reliability, you should monitor it over time. 
 
-The framework relies on online services that already provide metrics:
+Here are some examples of aspects you would want to monitor:
+- Business KPIs
+- NLP reliability
+- Servers statuses
+
+Some metrics are available on online services such as:
 - Cloud IaaS (Azure, AWS, Google) 
 - NLP services
-- 3rd party APIs
+- [Keymetrics](#keymetrics)
 
-[Keymetrics](https://keymetrics.io/) can be use to monitor the NodeJS process itself.
+For business monitoring, you can log and monitor your own metrics by integrating into your flow nodes provided by the Framework. They will log events into the following:
+- Facebook Analytics
+- Logstach
+- Azure App Insight
+- Local log File
 
-For business monitoring, the framework also provides nodes to log events to Facebook Analytics, Logstach, Azure App Insight, Simple Log File, etc ... that should be added to Node-RED flow.
 
 ### Keymetrics
 
-[Keymetrics](https://keymetrics.io/) is built on top of PM2 an advanced process manager designed for Node.js applications. 
-It provides a real-time dashboard to monitor ChatBot Server.
+[Keymetrics](https://keymetrics.io/) is an online monitoring system built on top of PM2, an advanced process manager designed for Node.js applications. 
+It provides a real-time dashboard you can use to monitor your ChatBot Server.
+Default metrics are CPU usage, Memory usage, git status, error count and http latency. You can add your own metrics through code (see [docs](http://docs.keymetrics.io/docs/pages/custom-metrics/)). 
 
+To link your server to keymetrics, run:
 ```
 pm2 link [private_key] [public_key]
 ```
