@@ -50,7 +50,7 @@ Do not serve "secret" files _as is_ from `webapp/static/`. You should instead
 
 
 
-<a name="building-a-chatbot"/> # Building a ChatBot 
+# Building a ChatBot 
 
 ## Server
 
