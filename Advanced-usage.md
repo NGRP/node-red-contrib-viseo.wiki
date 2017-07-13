@@ -17,11 +17,12 @@ If he doesn't, we recommend you use [[ nginx | Advanced-usage#nginx-as-a-reverse
 
 ## NGINX as a reverse proxy
 
-### Installation
-
 Node-RED listens to port 1880 by default. If you need to, you can open ports 80 and 443 only and use nginx as a reverse proxy to Node-RED.
 
 If you do so, then you can also use nginx to serve your SSL certificates for the https access instead of Node-RED.
+
+
+### Installation
 
 On Ubuntu, you can easily install nginx with the following command lines:
 ```
