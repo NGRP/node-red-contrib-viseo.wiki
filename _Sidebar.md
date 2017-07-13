@@ -10,5 +10,5 @@
 ## [[ Best practices | Best practices ]]
 ####  &nbsp;[[ Using the framework | Best-practices#using-the-framework ]]
 #### [[ Building a chatbot | Best-practices#building-a-chatbot ]]
-#### [[ Work processes | Best-practices#work-processes ]]
+#### [ Work processes ] (https://github.com/NGRP/node-red-contrib-viseo/wiki/Best-Practices#work-processes)
 ## [[ FAQ | FAQ ]]
