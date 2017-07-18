@@ -90,7 +90,18 @@ adminAuth: {
     }]
 },
 ```
-
+### Configure the Viseo Bot Framework
+Some features of the framework rely on information stored in the config.json file.
+The main piece of information you need to set is the domain on which the server runs.
+````
+vim data/config.json
+```
+Find and change the following line of json file:
+````
+"server" : {
+    "host": "https://yourdomainhere"
+}
+```
 ## Running
 
 The template contains 2 scripts which use PM2 to launch the bot: `start.sh` and `start.bat`
