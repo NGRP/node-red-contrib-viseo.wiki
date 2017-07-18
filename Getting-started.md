@@ -26,6 +26,7 @@ wget https://github.com/NGRP/node-red-viseo-bot/archive/master.zip
 unzip master.zip
 mv node-red-viseo-bot-master {mybot}
 ```
+At this point, you might want to follow our recommandations and [[ version | Best-Practices#versioning ]] your project.
 
 ### Node-RED
 
@@ -101,7 +102,7 @@ Find and change the following line of json file:
 "server" : {
     "host": "https://yourdomainhere"
 }
-```
+````
 ## Running
 
 The template contains 2 scripts which use PM2 to launch the bot: `start.sh` and `start.bat`
