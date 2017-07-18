@@ -87,7 +87,7 @@ data/*.log
 
 We also recommend that you do not save changes to conf files that are environment specific:
 ```
-git update-index --skip-worktree data/config.json start.sh
+git update-index --skip-worktree data/config.json
 ```
 
 Now you can add your files to your repository and push to the server.
