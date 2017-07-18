@@ -75,7 +75,7 @@ git remote add origin user@gitserver.com:yourrepository.git
 The command line above assumes you have ssh access to the git server "gitserver.com" with the username "user" (On GitHub, it would be git@github.com:myaccount/myrepository.git).
 
 You should set git to ignore automatically generated/downloaded files.
-Create the .gitignore file and insert in it the following lines: 
+Create the .gitignore file and insert the following lines: 
 ```
 node_modules
 node-red/*
