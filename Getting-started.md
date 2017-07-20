@@ -6,7 +6,7 @@ Use [NVM](https://github.com/creationix/nvm) to get a proper NodeJS installation
 
 ```
 wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.32.0/install.sh | bash
-nvm install 6
+nvm install 8
 ```
 We recommend using NVM so that node is tied to your user privileges thus preventing any security issues resulting from the use of the root user (or sudo). 
 
