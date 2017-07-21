@@ -110,6 +110,7 @@ The template contains 2 scripts which use PM2 to launch the bot: `start.sh` and 
 Edit the bot and set your own app name. If your server is hosting several ChatBot projects, then you must also change the port number and apply the same change in your nginx configuration if applicable.
 
 ````
+cd ..
 vim start.sh
 ````
 Then run the script.
