@@ -34,7 +34,7 @@ sudo apt-get install nginx
 
 It is now time to configure it.
 ```
-sudo vim /etc/nginx/site-available/mydomain.com
+sudo vim /etc/nginx/sites-available/mydomain.com
 ```
 
 Add the following lines to the file:
@@ -82,7 +82,7 @@ server {
 
 Enable the configuration and restart nginx.
 ```
-sudo ln -s /etc/nginx/site-available/mydomain.com /etc/nginx/site-enabled/
+sudo ln -s /etc/nginx/sites-available/mydomain.com /etc/nginx/sites-enabled/
 sudo service nginx restart
 ```
 
