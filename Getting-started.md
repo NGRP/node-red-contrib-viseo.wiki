@@ -95,7 +95,7 @@ adminAuth: {
 Some features of the framework rely on information stored in the config.json file.
 The main piece of information you need to set is the domain on which the server runs.
 ```
-vim data/config.json
+vim config.json
 ```
 Find and change the following line of json file:
 ```
