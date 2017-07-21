@@ -71,7 +71,7 @@ You **MUST** update [the password](http://nodered.org/docs/security) defined in 
 
 First create a new password with the `node-red-admin` command line:
 ```
-sudo npm install -g node-red-admin
+npm install -g node-red-admin
 node-red-admin hash-pw
 ```
 Copy the resulting hash.
