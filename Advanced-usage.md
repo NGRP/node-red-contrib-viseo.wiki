@@ -85,6 +85,11 @@ Enable the configuration and restart nginx.
 sudo ln -s /etc/nginx/sites-available/mydomain.com /etc/nginx/sites-enabled/
 sudo service nginx restart
 ```
+### Issues
+
+`Port already in use` indicate that an other server is running on the port 80.
+Try to stop apache2 `sudo services apache2 stop` then retry. 
+If it works uninstall Apache2 `sudo apt-get remove apache2*`
 
 
 ## Monitoring 
