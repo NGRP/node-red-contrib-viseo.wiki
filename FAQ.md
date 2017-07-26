@@ -14,6 +14,13 @@ A development environment like [Visual Studio Code](https://code.visualstudio.co
 - Memory: 1.5Gb (the process use average 500Mb) 
 - Disk: 10Gb
 
+### Domaine and Certificate
+
+Each VM Must have a subdomain name bind to it's IP Address in order to
+- generate an SSL Certificate with Let's Encrypt
+- bind the external port to internal server with NGinx
+
+
 ## Installation access
 To install the framework in a preproduction/production environment you need SSH access to that environment.
 Any person who wishes to install the framework needs to provide his ssh public key to get that access.
