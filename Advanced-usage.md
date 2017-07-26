@@ -42,7 +42,7 @@ Add the following lines to the file:
 server {
     #only ports 80 and 443 are open
     listen 80;
-    listen 443 ssl http2;
+    listen 443 ssl;
 
     #server name
     server_name mydomain.com;
