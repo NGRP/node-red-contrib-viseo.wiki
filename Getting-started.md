@@ -71,8 +71,7 @@ You **MUST** update [the password](http://nodered.org/docs/security) defined in 
 
 First create a new password with the `node-red-admin` command line:
 ```
-npm install -g node-red-admin
-node-red-admin hash-pw
+node -e "console.log(require('bcryptjs').hashSync(process.argv[1], 8));" your-password-here
 ```
 Copy the resulting hash.
 Then edit your `node-red-config.js` file:
