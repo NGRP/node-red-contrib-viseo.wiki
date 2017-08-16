@@ -21,4 +21,6 @@
 
 [[ Work processes | Best-practices#work-processes ]]
 
+## [[ My first node | My-first-node ]]
+
 ## [[ FAQ | FAQ ]]
