@@ -90,6 +90,7 @@ Here, there isn't any help text to be displayed on Node-RED.
 ### The JS file
 
 → Learn the [basics](https://nodered.org/docs/creating-nodes/node-js) first.  
+→ The complete JS file is available [here](https://github.com/NGRP/node-red-contrib-viseo/blob/master/node-red-contrib-qrcode/node-qrcode.js).  
 The JS file consists of a main function, _module.exports_, and the node's behavior functions.
 
 ```
@@ -109,7 +110,7 @@ module.exports = function(RED) {
 The first thing to do in the JS file is to create the node with the _RED.nodes.createNode_ function. This is usually done in the _register_ function.  
 All the editable inputs defined in the HTML file can be found in the config object.  
 
-Here, we defined two main methods in our code, _input_ and _stop_.
+Here, we defined two main methods in our code: _input_ and _stop_.
 
 ```
 const stop  = (done) => { done(); }
@@ -140,40 +141,7 @@ const input = (node, data, config) => {
 }
 ```
 
-The _input_ method uses the editable inputs (config.input and config.output) and decribes the node's behavior.
-
-```
-const decodeBuffer = (buffer, callback) => {
-
-  // 1. Decode image
-  jimp.read(buffer, (err, image) => {
-    if (err){ return callback(err); }
-    
-    // 2. Decode QRCode
-    let data = jsQr.decodeQRFromImage(image.bitmap.data, image.bitmap.width, image.bitmap.height);
-
-    // 3. Check is JSON
-    try { 
-      let json = JSON.parse(data); 
-      return callback(undefined, json);
-    } catch (ex) { /* exception */ }
-
-    // 4. Is string
-    if (data.indexOf('http') !== 0) {
-      return callback(undefined, { 'text' : data });
-    }
-    
-    // 5. Parse URL parameters
-    let qs  = data.indexOf('?')
-    if (qs  < 0) return callback(undefined, { url : data });
-
-        qs  = queryString.parse(data.substring(qs+1))
-    qs.url  = data
-    return callback(undefined, qs);
-  });
-}
-```
-
+The _input_ method uses the editable inputs (config.input and config.output) and decribes the node's behavior.   
 In this node, we only have 1 output. A call to _node.send(data)_ sends the message to the output. A call to _node.error(err)_ sends an error to Node-RED and stops the flow, while a call to _node.warn(err)_ will not stop the flow.
 
 ### The JSON file
@@ -204,5 +172,5 @@ In this node, we only have 1 output. A call to _node.send(data)_ sends the messa
 }
 ```
 
-If we had several nodes in our folder, we should add them to the 'nodes' section.
+For several nodes in the folder, we should add them to the 'nodes' section.
 
