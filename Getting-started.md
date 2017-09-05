@@ -17,45 +17,27 @@ We also strongly recommend you install [PM2](https://github.com/Unitech/pm2) to 
 ```
 npm install -g pm2
 ```
+### The VISEO BOT framework
+The [VISEO BOT framework](https://github.com/NGRP/viseo-bot-template) relies on Node-RED and supplies a series of modules for bot conversation design.
+You can install it by typing the following commands: 
+
+```
+mkdir ~/[bot] && cd ~/[bot]
+wget https://github.com/NGRP/node-red-viseo-bot/archive/master.zip framework.zip
+unzip framework.zip
+cd framework
+npm install
+```
 
 ### Your bot
-We provide a [template](http://bot.viseo.io) to easily get started with a Chat bot project with our Framework.
+We provide a [template](http://bot.viseo.io) to easily get started with a Chat bot project with our Framework. This folder will contain all the information specific to your bot, such as your conversation flows.
 
 ```
-wget https://github.com/NGRP/node-red-viseo-bot/archive/master.zip
-unzip master.zip
-mv node-red-viseo-bot-master {mybot}
+cd ..
+wget https://github.com/NGRP/viseo-bot-template/archive/master.zip bot.zip
+unzip bot.zip
 ```
 At this point, you might want to follow our recommandations and [[ version | Best-Practices#versioning ]] your project.
-
-### Node-RED
-
-Install [Node-RED](https://nodered.org/docs/getting-started/installation)
-You can find the [latest version here](https://github.com/node-red/node-red/releases/latest).
-
-Download the source code:
-```
-cd {mybot}/node-red
-wget https://github.com/node-red/node-red/releases/download/{version}/node-red-{version}.zip
-unzip node-red-{version}.zip
-ln -s node-red-{version} node-red-current
-```
-
-Install Node-RED:
-```
-cd node-red-current
-npm install
-```
-
-### The framework
-
-The modules available in the framework are listed in the [template's](http://bot.viseo.io) `package.json` file.
-
-Install those modules:
-```
-cd ../..
-npm install
-```
 
 ## Configuration
 
