@@ -14,6 +14,8 @@
 
 [[ Monitoring | Advanced-usage#monitoring ]]
 
+[[ Docker | Advanced-usage#docker ]]
+
 ## [[ Best practices | Best practices ]]
 &nbsp;[[ Using the framework | Best-practices#using-the-framework ]]
 
