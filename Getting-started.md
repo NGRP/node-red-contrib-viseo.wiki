@@ -43,7 +43,6 @@ At this point, you might want to follow our recommandations and [[ version | Be
 
 ## Configuration
 
-### Configure Node-RED
 In our framework, the file `framework/conf/node-red-config.js` is a copy of Node-RED's `settings.js` to manage custom configuration.
 We have modified it so that it would accept environmental variables and also so that it would load additional conf information in the `bot/conf/config.js`.
 
@@ -62,8 +61,8 @@ vim config.js
 ```
 Search for the following lines, change the username and paste the password:
 ```
-adminAuth: {
-    type: "credentials",
+
+"admin": {
     users: [{
         username: "demo",
         password: "new password hash", 
@@ -71,18 +70,12 @@ adminAuth: {
     }]
 },
 ```
-### Configure the Viseo Bot Framework
-Some features of the framework rely on information stored in the config.json file.
-The main piece of information you need to set is the domain on which the server runs.
-```
-vim config.json
-```
-Find and change the following line of json file:
-```
-"server" : {
-    "host": "https://yourdomainhere"
-}
-```
+
+In this example, the configuration is set for the `dev`environment. You will need to define similar configurations for each environment you will need.
+
+In the same file, you can also change the `server.host` value depending on your bot url.
+
+
 ## Running
 
 The template contains 2 scripts which use PM2 to launch the bot: `start.sh` and `start.bat`
