@@ -37,29 +37,28 @@ cd ..
 wget https://github.com/NGRP/viseo-bot-template/archive/master.zip bot.zip
 unzip bot.zip
 ```
+Any additional node-red-contrib module you would want to install in your project should be in the `/node-red-contrib` folder
+
 At this point, you might want to follow our recommandations and [[ version | Best-Practices#versioning ]] your project.
 
 ## Configuration
 
 ### Configure Node-RED
-In our template, the file `/data/node-red-config.js` is a copy of Node-RED's `settings.js` to manage custom configuration.
-It sets the following settings:
-* All critical files are in the `/data` directory. 
-* The flow and credentials are included in this directory
-* Any additional node-red-contrib module you would want to install in your project should be in the `/node-red-contrib` folder
-
+In our framework, the file `framework/conf/node-red-config.js` is a copy of Node-RED's `settings.js` to manage custom configuration.
+We have modified it so that it would accept environmental variables and also so that it would load additional conf information in the `bot/conf/config.js`.
 
 You **MUST** update [the password](http://nodered.org/docs/security) defined in this file.
 
-First create a new password with the `node-red-admin` command line:
+First create a new password with the command lines:
 ```
+npm install bcryptjs
 node -e "console.log(require('bcryptjs').hashSync(process.argv[1], 8));" your-password-here
 ```
 Copy the resulting hash.
-Then edit your `node-red-config.js` file:
+Then edit your `config.js` file:
 ```
-cd data
-vim node-red-config.js
+cd ~/[bot]/bot/conf/
+vim config.js
 ```
 Search for the following lines, change the username and paste the password:
 ```
