@@ -93,7 +93,8 @@ The parameters for these scripts are as follows:
 
 On Unix or Mac:
 ````
-bash start.sh [ -p port ] [ --url http://url ] [ --docker ] --env [ dev|prod ] [ --credential-secret passphrase ] appName
+cd [path to bot]
+bash [path to framework]/start.sh [ -p port ] [ --url http://url ] [ --docker ] --env [ dev|prod ] [ --credential-secret passphrase ] appName
 ````
 
 Check that the app is launched:
