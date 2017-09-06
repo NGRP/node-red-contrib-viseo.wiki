@@ -18,7 +18,7 @@ We also strongly recommend you install [PM2](https://github.com/Unitech/pm2) to 
 npm install -g pm2
 ```
 ### The VISEO BOT framework
-The [VISEO BOT framework](https://github.com/NGRP/viseo-bot-template) relies on Node-RED and supplies a series of modules for bot conversation design.
+The [VISEO BOT framework](https://github.com/NGRP/viseo-bot-template) relies on [Node-RED](https://nodered.org/) and supplies a series of modules for bot conversation design.
 You can install it by typing the following commands: 
 
 ```
