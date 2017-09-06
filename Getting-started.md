@@ -25,7 +25,7 @@ You can install it by typing the following commands:
 mkdir ~/[bot] && cd ~/[bot]
 wget https://github.com/NGRP/node-red-viseo-bot/archive/master.zip
 unzip master.zip
-mv master framework
+mv node-red-viseo-bot-master framework
 cd framework
 npm install
 ```
