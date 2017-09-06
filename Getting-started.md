@@ -30,14 +30,19 @@ npm install
 ```
 
 ### Your bot
-We provide a [template](http://bot.viseo.io) to easily get started with a Chat bot project with our Framework. This folder will contain all the information specific to your bot, such as your conversation flows.
+We provide a [template](http://bot.viseo.io) to easily get started with a Chat bot project with our Framework. This folder will contain all the information specific to your bot : 
+* `conf` : configuration files for Node-RED and the framework ( [[ see below | Getting-started#configuration ]] )
+* `data` : all the data for your bot (conversation flows, local databases...etc)
+* `node-red-contrib` : any additional node-red-contrib module you would want to install in your project
+* `webapp` : content your app needs to serve, including medias
 
-```
+This template can be installed by using the following command lines
+`````
 cd ..
-wget https://github.com/NGRP/viseo-bot-template/archive/master.zip bot.zip
-unzip bot.zip
-```
-Any additional node-red-contrib module you would want to install in your project should be in the `/node-red-contrib` folder
+wget https://github.com/NGRP/viseo-bot-template/archive/master.zip
+unzip master.zip
+mv viseo-bot-template-master bot
+`````
 
 At this point, you might want to follow our recommandations and [[ version | Best-Practices#versioning ]] your project.
 
