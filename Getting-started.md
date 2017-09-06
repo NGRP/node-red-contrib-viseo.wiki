@@ -51,7 +51,7 @@ At this point, you might want to follow our recommandations and [[ version | Be
 In our framework, the file `framework/conf/node-red-config.js` is a copy of Node-RED's `settings.js` to manage custom configuration.
 We have modified it so that it would accept environmental variables and also so that it would load additional conf information in the `bot/conf/config.js`.
 
-You **MUST** update [the password](http://nodered.org/docs/security) defined in this file. These credentials will grant you access to the Flow editing interface.
+Among other things, this file defines the credentials that will grant you access to the bot editing interface. You **MUST** update [the password](http://nodered.org/docs/security) defined in this file.
 
 First create a new password with the command lines:
 ```
