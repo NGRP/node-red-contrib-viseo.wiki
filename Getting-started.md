@@ -78,7 +78,7 @@ Search for the following lines, change the username and paste the password:
 
 In this example, the configuration is set for the `dev`environment. You will need to define similar configurations for each environment you will need.
 
-In the same file, you can also change the `server.host` value depending on your bot url.
+In the same file, you can also change the `server.host` value to match your bot url.
 
 
 ## Running
