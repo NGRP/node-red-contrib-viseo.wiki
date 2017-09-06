@@ -84,16 +84,16 @@ In the same file, you can also change the `server.host` value to match your bot 
 ## Running
 
 The template contains 2 scripts which use PM2 to launch the bot: `start.sh` and `start.bat`
+The parameters for these scripts are as follows:
+* `p` is the port on which Node-RED will run (1880 by default)
+* `url` is the server url if you wish to override the one you defined in `conf/config.js`
+* `docker` specifies if you are running the service from a docker container (the script then uses pm2-docker)
+* `env` is the environment in which the service will run. Note that this value must match the keys in your conf/config.js file
+* `credential-secret` is the secret passphrase you want to use to encrypt the credentials in your flows.
 
-Edit the bot and set your own app name. If your server is hosting several ChatBot projects, then you must also change the port number and apply the same change in your nginx configuration if applicable.
-
+On Unix or Mac:
 ````
-cd ..
-vim start.sh
-````
-Then run the script.
-````
-bash start.sh
+bash start.sh [ -p port ] [ --url http://url ] [ --docker ] --env [ dev|prod ] [ --credential-secret passphrase ] appName
 ````
 
 Check that the app is launched:
