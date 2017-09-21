@@ -12,16 +12,27 @@ When prompted, choose "Register an existing bot built with Bot Builder SDK".
 
 ![register existing bot](https://github.com/NGRP/node-red-contrib-viseo/blob/master/node-red-contrib-botbuilder/doc/Microsoft%20Bot%20Framework.png)
 
-While editing your bot settings, you have to define your "messaging endpoint" which will be ```http://[your server url]/api/v1/messages```.
+This MS Bot Framework app defines your bot. You can add as many channels as you want, MS Bot Framework will redirect all the messages to your messaging endpoint, to your bot server.
 
-This app defines your bot. You can add as many channels as you want, MS Bot Framework will redirect all the messages to your messaging endpoint, to your bot server.
+To define your "messaging endpoint", edit your app settings and enter for `messaging endpoint` 
+```
+https://[your server url]/api/v1/messages
+```
+The MS Bot Framework only accepts https URLs. If your server is not reachable by https yet, we advise you to follow the links below to enable https on your server.
+
+<ul>
+<li>[[ Advanced usage : HTTPS | Advanced-usage#https ]]</li>
+<li>[[ FAQ : SSL certificates | FAQ#ssl-certificates ]]</li>
+</ul> 
+
+<br/>
 
 Finally, you need to register your bot with Microsoft and generate an ***App Id*** and ***password***.<br/>
 The MS Bot Framework won't store the password for you so you need to save those elsewhere.
 
 ## Your bot server
 Now you must configure your server to receive messages.<br/>
-In your server UI (http://[your server url]/), add the following nodes to your flow.<br/><br/>
+In your server UI (https://[your server url]/), add the following nodes to your flow.<br/><br/>
 
 
 ![flow example](https://github.com/NGRP/node-red-contrib-viseo/blob/master/node-red-contrib-botbuilder/doc/flow_example.png)
