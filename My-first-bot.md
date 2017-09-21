@@ -16,8 +16,12 @@ While editing your bot settings, you have to define your "messaging endpoint" wh
 
 This app defines your bot. You can add as many channels as you want, MS Bot Framework will redirect all the messages to your messaging endpoint, to your bot server.
 
-## Your bot server
+Finally, you need to register your bot with Microsoft and generate an ***App Id*** and ***password***.<br/>
+The MS Bot Framework won't store the password for you so you need to save those elsewhere.
 
+## Your bot server
+Now we must configure our server to receive messages.<br/>
+In your server UI (http://[your server url]/) 
 
 
 ## Add channels
