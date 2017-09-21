@@ -49,8 +49,7 @@ Double-click on the `Bot Server` node and enter the ***App Id*** and ***Password
 Now your server is all set ! You can already test by going in your MS Bot Framework app and click on the "Test" button. This will open a webchat panel with which you can speak with your bot.
 
 ## Add channels
-
-
-### Facebook
+You can now add your channels in the "Channels" tab (Facebook Messenger for instance) and follow the procedure explained in the form.
 
 ### Other Channels
+Google Home, Alexa and We Chat will soon be supported by the framework too.
