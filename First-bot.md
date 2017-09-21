@@ -6,4 +6,4 @@
 
 ## Bot Builder
 
-## Google Home, Alexa, SARAH...etc
+## Other Solutions
