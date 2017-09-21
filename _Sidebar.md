@@ -5,7 +5,7 @@
 [[ Configuration | Getting-started#configuration ]]
 
 [[ Running | Getting-started#running ]]
-## [[My First Bot | First bot ]]
+## [[My first bot | First-bot ]]
 ## [[ Advanced usage | Advanced-usage ]]
 
 [[ HTTPS | Advanced-usage#https ]]
