@@ -1,5 +1,9 @@
-# MS Bot Framework
+## MS Bot Framework
 
-# Facebook
+### Facebook
 
-# Bot Builder
+### Other channels
+
+## Bot Builder
+
+## Google Home, Alexa, SARAH...etc
