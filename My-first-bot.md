@@ -12,7 +12,7 @@ When prompted, choose "Register an existing bot built with Bot Builder SDK".
 
 ![register existing bot](https://github.com/NGRP/node-red-contrib-viseo/blob/master/node-red-contrib-botbuilder/doc/Microsoft%20Bot%20Framework.png)
 
-This MS Bot Framework app defines your bot. You can add as many channels as you want, MS Bot Framework will redirect all the messages to your messaging endpoint, to your bot server.
+This MS Bot Framework app defines your bot. You can add as many channels as you want, MS Bot Framework will redirect all the messages to a unique messaging endpoint, to your bot server.
 
 To define your "messaging endpoint", edit your app settings and enter for `messaging endpoint` 
 ```
