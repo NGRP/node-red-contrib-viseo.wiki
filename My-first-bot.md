@@ -16,10 +16,14 @@ While editing your bot settings, you have to define your "messaging endpoint" wh
 
 This app defines your bot. You can add as many channels as you want, MS Bot Framework will redirect all the messages to your messaging endpoint, to your bot server.
 
+## Your bot server
+
+
+
+## Add channels
+
+### Basic testing
+
 ### Facebook
 
-### Other channels
-
-## Bot Builder and your bot
-
-## Other Solutions
+### Other Channels
