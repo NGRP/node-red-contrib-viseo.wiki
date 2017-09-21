@@ -51,5 +51,5 @@ Now your server is all set ! You can already test by going in your MS Bot Framew
 ## Add channels
 You can now add your channels in the "Channels" tab (Facebook Messenger for instance) and follow the procedure explained in the form.
 
-### Other Channels
+## Other Channels
 Google Home, Alexa and We Chat will soon be supported by the framework too.
