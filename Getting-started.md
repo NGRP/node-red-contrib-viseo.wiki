@@ -104,5 +104,11 @@ pm2 list
 ```
 If an error occurred, use the command line `pm2 log` for more information.
 
+## Further Reading
 
+To go further you can
+<ul>
+<li>[[ Enable SSL | FAQ#ssl-certificates ]] and [[use nginx as a reverse proxy | Advanced-usage#nginx-as-a-reverse-proxy ]]</li>
+<li>[[ Start your first bot | My-first-bot ]]</li>
+</ul>
 
