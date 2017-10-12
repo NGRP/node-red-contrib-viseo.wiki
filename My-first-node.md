@@ -149,21 +149,21 @@ In this node, we only have 1 output. A call to _node.send(data)_ sends the messa
 ```
 {
     "name"          : "node-red-contrib-viseo-qrcode",
-    "version"       : "0.0.4",
+    "version"       : "0.0.1",
     "description"   : "Decodes a given QrCode",
     "dependencies"  : {
         "jsqr": "^0.2.2",
         "jimp": "^0.2.27",
         "request": "^2.81.0",
         "query-string": "^5.0.0",
-        "node-red-viseo-helper" : "*"
+        "node-red-viseo-helper" : "~0.1"
     },
     "repository" : {
         "type":"git",
         "url":""
     },
     "license": "Apache-2.0",
-    "keywords": [ "node-red" ],
+    "keywords": [ "viseo", "sarah", "node-red" ],
     "node-red" : {
         "nodes": {
             "qrcode": "node-qrcode.js"
