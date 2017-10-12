@@ -1,4 +1,6 @@
-## Installation
+## Installation: Server
+
+First you need to install all unix requirement in order to run NodeJS, PM2, NGinx, ...
 
 ### NodeJS
 
@@ -17,8 +19,26 @@ We also strongly recommend you install [PM2](https://github.com/Unitech/pm2) to 
 ```
 npm install -g pm2
 ```
-### The VISEO BOT framework
-The [VISEO BOT framework](https://github.com/NGRP/viseo-bot-template) relies on [Node-RED](https://nodered.org/) and supplies a series of modules for bot conversation design.
+
+## Installation: VISEO Bot Maker
+
+The VISEO Bot Maker relies on :
+A [set of Node-RED modules](https://github.com/NGRP/node-red-contrib-viseo) (this repo) already deployed on NPM and used by [a core project](https://github.com/NGRP/node-red-viseo-bot) and [a bot project](https://github.com/NGRP/viseo-bot-template)
+ 
+You should have the following files:
+
+```
+viseo-bot-maker/
+-- bot-framework/
+---- node_modules/ <== (installed by package.json)
+-- bot-template/   <== (aka your bot)
+---- data/         <== (all bot's data)
+```
+
+
+### The VISEO BOT Project
+
+The [VISEO BOT Maker](https://github.com/NGRP/viseo-bot-template) relies on [Node-RED](https://nodered.org/) and supplies a series of modules for bot conversation design.
 You can install it by typing the following commands: 
 
 ```
@@ -30,7 +50,8 @@ cd framework
 npm install
 ```
 
-### Your bot
+### Your BOT Project
+
 We provide a [template](http://bot.viseo.io) to easily get started with a Chat bot project with our Framework. This folder will contain all the information specific to your bot : 
 * `conf` : configuration files for Node-RED and the framework ( [[ see below | Getting-started#configuration ]] )
 * `data` : all the data for your bot (conversation flows, local databases...etc)
@@ -51,6 +72,8 @@ At this point, you might want to follow our recommandations and [[ version | Be
 
 In our framework, the file `framework/conf/node-red-config.js` is a copy of Node-RED's `settings.js` to manage custom configuration.
 We have modified it so that it would accept environmental variables and also so that it would load additional conf information in the `bot/conf/config.js`.
+
+### Set a Passsword
 
 Among other things, this file defines the credentials that will grant you access to the bot editing interface. You **MUST** update [the password](http://nodered.org/docs/security) defined in this file.
 
@@ -76,8 +99,9 @@ Search for the following lines, change the username and paste the password:
     }]
 },
 ```
+### Environment
 
-In this example, the configuration is set for the `dev`environment. You will need to define similar configurations for each environment you will need.
+In this example, the configuration is set for the `config.dev`environment. You will need to define similar configurations for each environment you will need.
 
 In the same file, you can also change the `server.host` value to match your bot url.
 
@@ -97,6 +121,11 @@ On Unix or Mac:
 cd [path to bot]
 bash [path to framework]/start.sh [ -p port ] [ --url http://url ] [ --docker ] --env [ dev|prod ] [ --credential-secret passphrase ] Appname
 ````
+
+For instance:
+```
+../bot-framework/start.sh -p 1880 --env dev --credential-secret secret-password MyFirstBot
+```
 
 Check that the app is launched:
 ```
