@@ -139,7 +139,7 @@ The Node-RED server is now available at `http://ip-address:1880` Do not forget t
 
 Microsoft Bot Builder required an HTTPs connection. To go further you can:
 <ol>
-<li>[[ Enable SSL | FAQ#ssl-certificates ]]</li> 
+<li>[[ Enable LetsEncrypt SSL | FAQ#ssl-certificates ]]</li> 
 <li>[[ Setup NGINX as a reverse proxy | Advanced-usage#nginx-as-a-reverse-proxy ]]</li>
 <li>[[ Start your first bot | My-first-bot ]]</li>
 </ol>
