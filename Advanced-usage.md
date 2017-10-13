@@ -77,6 +77,10 @@ server {
         proxy_set_header Connection "upgrade";
     }
 
+    # Used by LetsEncrypt
+    #location '/.well-known/acme-challenge' {
+    #    root /var/www/html;
+    #}
 }
 ````
 
