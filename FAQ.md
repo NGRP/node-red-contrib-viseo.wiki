@@ -31,10 +31,25 @@ Windows users need to use Puttygen to generate their key pairs.
 ## SSL Certificates
 You can use [Cerbot](https://certbot.eff.org) to automatically generate your SSL certificates. The tutorial to do so is [here](https://certbot.eff.org/#ubuntutrusty-nginx).
 
+In a Nutshell:
+- Bind your IP Address to a domain name
+- Open port 80 on your VM
+- Create path to `/var/www/html`
+- [[ Install NGINX | Advanced-usage#nginx-as-a-reverse-proxy ]]
+- Run CertBot and [[ Setup NGINX | Advanced-usage#nginx-as-a-reverse-proxy ]] for your bot
+
 We advise you to choose the `certonly` option at launch and manually add the following lines to your nginx `server` configuration:
 ````
-location '/.well-known/acme-challenge' {
-    root /var/www/html;
+server {
+    #only ports 80
+    listen 80;
+
+    #server name
+    server_name demo.my.server;
+
+    location '/.well-known/acme-challenge' {
+        root /var/www/html;
+    }
 }
 ````
 
