@@ -33,7 +33,7 @@ You can use [Cerbot](https://certbot.eff.org) to automatically generate your SSL
 
 In a Nutshell:
 - Bind your IP Address to a domain name
-- Open port 80 on your VM
+- Open port 80 and 443 on your VM
 - Create path to `/var/www/html`
 - [[ Install NGINX | Advanced-usage#nginx-as-a-reverse-proxy ]]
 - Run CertBot and [[ Setup NGINX | Advanced-usage#nginx-as-a-reverse-proxy ]] for your bot
