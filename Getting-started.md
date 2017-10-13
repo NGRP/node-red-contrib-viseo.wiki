@@ -135,9 +135,12 @@ If an error occurred, use the command line `pm2 log` for more information.
 
 ## Further Reading
 
-To go further you can
-<ul>
-<li>[[ Enable SSL | FAQ#ssl-certificates ]] and [[use nginx as a reverse proxy | Advanced-usage#nginx-as-a-reverse-proxy ]]</li>
+The Node-RED server is now available at `http://ip-address:1880` Do not forget to open 1880 on you Virtual Machine.
+
+Microsoft Bot Builder required an HTTPs connection. To go further you can:
+<ol>
+<li>[[ Enable SSL | FAQ#ssl-certificates ]]</li> 
+<li>[[use nginx as a reverse proxy | Advanced-usage#nginx-as-a-reverse-proxy ]]</li>
 <li>[[ Start your first bot | My-first-bot ]]</li>
-</ul>
+</ol>
 
