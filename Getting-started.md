@@ -1,4 +1,13 @@
-## Installation: Server
+You can try VISEO Bot Maker on Windows with an [all-in-one zip release](https://github.com/NGRP/node-red-contrib-viseo/releases). Simply unzip the archive then click `start.bat`.The default flow use [SARAH](http://sarah.encausse.net) nodes running Microsoft Speech Engine locally. 
+
+But to go further with [Microsoft Bot Framework](https://dev.botframework.com/), Google Home, Alexa or WeChat the machine must exposed online webhooks.
+
+## Start a Virtual Machine
+
+The VISEO Bot Maker has been tested with Ubuntu 14 on Azure, AWS, and Google. See [FAQ for Detailed Configuration](https://github.com/NGRP/node-red-contrib-viseo/wiki/FAQ).
+
+
+## Setup the Server
 
 First you need to install all unix requirement in order to run NodeJS, PM2, NGinx, ...
 
@@ -20,7 +29,7 @@ We also strongly recommend you install [PM2](https://github.com/Unitech/pm2) to 
 npm install -g pm2
 ```
 
-## Installation: VISEO Bot Maker
+## Install the VISEO Bot Maker
 
 The VISEO Bot Maker relies on :
 A [set of Node-RED modules](https://github.com/NGRP/node-red-contrib-viseo) (this repo) already deployed on NPM and used by [a core project](https://github.com/NGRP/node-red-viseo-bot) and [a bot project](https://github.com/NGRP/viseo-bot-template)
@@ -68,7 +77,7 @@ mv viseo-bot-template-master bot
 
 At this point, you might want to follow our recommandations and [[ version | Best-Practices#versioning ]] your project.
 
-## Configuration
+## Configure the VISEO Bot Maker
 
 In our framework, the file `framework/conf/node-red-config.js` is a copy of Node-RED's `settings.js` to manage custom configuration.
 We have modified it so that it would accept environmental variables and also so that it would load additional conf information in the `bot/conf/config.js`.
@@ -106,7 +115,7 @@ In this example, the configuration is set for the `config.dev`environment. You w
 In the same file, you can also change the `server.host` value to match your bot url.
 
 
-## Running
+## Running the server
 
 The template contains 2 scripts which use PM2 to launch the bot: `start.sh` and `start.bat`
 The parameters for these scripts are as follows:
