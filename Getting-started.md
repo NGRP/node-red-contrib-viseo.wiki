@@ -120,7 +120,7 @@ In this example, the configuration is set for the `config.dev`environment. You w
 In the same file, you can also change the `server.host` value to match your bot url.
 
 
-## Running the server
+## Run the Node-RED Server
 
 The template contains 2 scripts using PM2. To launch the bot: `start.sh` and `start.bat`
 
