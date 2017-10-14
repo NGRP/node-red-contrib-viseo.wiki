@@ -1,6 +1,6 @@
 You can try VISEO Bot Maker on Windows with an [all-in-one zip release](https://github.com/NGRP/node-red-contrib-viseo/releases). Simply unzip the archive then click `start.bat`.The default flow use [SARAH](http://sarah.encausse.net) nodes running Microsoft Speech Engine locally. 
 
-But to go further with [Microsoft Bot Framework](https://dev.botframework.com/), Google Home, Alexa or WeChat the machine must exposed online webhooks.
+But to go further with [Microsoft Bot Framework](https://dev.botframework.com/), Google Home, Alexa or WeChat the machine MUST expose online webhooks.
 
 ## Start a Virtual Machine
 
