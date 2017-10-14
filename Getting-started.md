@@ -122,7 +122,19 @@ In the same file, you can also change the `server.host` value to match your bot 
 
 ## Running the server
 
-The template contains 2 scripts which use PM2 to launch the bot: `start.sh` and `start.bat`
+The template contains 2 scripts using PM2. To launch the bot: `start.sh` and `start.bat`
+
+On Unix or Mac:
+```
+../bot-framework/start.sh -p 1880 --env dev --credential-secret secret-password MyFirstBot
+```
+
+Usage:
+````
+cd [path to bot]
+bash [path to framework]/start.sh [ -p port ] [ --url http://url ] [ --docker ] --env [ dev|prod ] [ --credential-secret passphrase ] Appname
+````
+
 The parameters for these scripts are as follows:
 * `p` is the port on which Node-RED will run (1880 by default)
 * `url` is the server url if you wish to override the one you defined in `conf/config.js`
@@ -130,16 +142,6 @@ The parameters for these scripts are as follows:
 * `env` is the environment in which the service will run. Note that this value must match the keys in your conf/config.js file
 * `credential-secret` is the secret passphrase you want to use to encrypt the credentials in your flows.
 
-On Unix or Mac:
-````
-cd [path to bot]
-bash [path to framework]/start.sh [ -p port ] [ --url http://url ] [ --docker ] --env [ dev|prod ] [ --credential-secret passphrase ] Appname
-````
-
-For instance:
-```
-../bot-framework/start.sh -p 1880 --env dev --credential-secret secret-password MyFirstBot
-```
 
 Check that the app is launched:
 ```
