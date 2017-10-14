@@ -2,7 +2,7 @@ You can try VISEO Bot Maker on Windows with an [all-in-one zip release](https://
 
 But to go further with [Microsoft Bot Framework](https://dev.botframework.com/), Google Home, Alexa or WeChat the machine MUST expose online webhooks.
 
-## Start a Virtual Machine
+## Create a Virtual Machine
 
 The VISEO Bot Maker has been tested with Ubuntu 14 on [Azure](https://portal.azure.com/), [AWS](https://aws.amazon.com/console/), and [Google](https://console.cloud.google.com/). See [FAQ for Detailed Configuration](https://github.com/NGRP/node-red-contrib-viseo/wiki/FAQ).
 
@@ -12,7 +12,7 @@ The VISEO Bot Maker has been tested with Ubuntu 14 on [Azure](https://portal.azu
 4. Connect throught SSH (use Putty on Windows)
 
 
-## Setup the Server
+## Install the Server
 
 First you need to install all unix requirement in order to run NodeJS, PM2, NGinx, ...
 
