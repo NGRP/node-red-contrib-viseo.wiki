@@ -115,3 +115,6 @@ To link your server to keymetrics, run:
 pm2 link [private_key] [public_key]
 ```
 
+## Docker
+
+TBW.
