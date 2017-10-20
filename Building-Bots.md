@@ -67,3 +67,21 @@ The VISEO Bot Maker provides an open API to connect custom channels.
 - The [WeChat](https://github.com/NGRP/node-red-contrib-viseo/tree/master/node-red-contrib-wechat) node is an implementation of the Bot Wrapper dedicated to WeChat (and chinese market)
 
 More implementation like Alexa are on the way. Implementations are performed aside customer projects.
+
+## Going Further
+
+The VISEO Bot Maker provides lots of nodes to manipulate and design conversation.
+- **Speech Recognition** like Bing Speech, Google Speech, ... use AI to convert Audio Buffer to raw text
+- **Natural Language Processor** (NLP/NLU) like DialogFlow, LUIS, ... use AI to convert raw text to intents and entities
+- **Computer Vision** like MS Cognitive Services, Google Vision, ... use AI to convert images into meaning
+- **Analytics** like FaceBook Analytics, Azure App Insight, ... forward bot behavior to dashboard to manage KPI.
+
+VISEO add and improves nodes for it's customers. For instance
+- the Salesforce node helps bots to retrieve data from salesforce to perform care level 1.
+- the Sensit node monitor IoT device to perform proactive actions
+
+
+
+
+
+
