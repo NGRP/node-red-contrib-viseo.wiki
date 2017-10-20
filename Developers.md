@@ -51,7 +51,10 @@ Do not serve "secret" files _as is_ from `webapp/static/`. You should instead
 
 ## Team Work
 
-## Versioning
+
+
+### Versioning
+
 There are several reasons why you would want to version your project.
 It enables you to keep track of the history of your flow and nodes, it acts as a backup and it will facilitate publishing actions.
 
