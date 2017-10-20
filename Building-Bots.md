@@ -1,10 +1,23 @@
-The goal of this page is to guide you through the construction of a bot or Facebook.
-Our framework offers the possibility to plug a multitude of channels. Amongst many solutions, we rely on the [ MS Bot Framework ](https://dev.botframework.com/) which handles up to 12 different channels including Facebook, Skype and Slack.
+Now that you've [[ installed your bot | Getting started ]], you might want to create your first flow. Before getting started you should look at [Node-RED documentation](https://nodered.org/docs/) to understand the Editor UI.
 
-This Chapter assumes you already have installed the framework on a server. If you haven't, please follow our [[ installation process | Getting-started#user-content-installation ]].
+## SARAH
 
+[SARAH](http://sarah.encausse.net) is a SmartHome opensource project created in 2012 to control internet of Things with voice commands. It was build on top of Microsoft Speech Recognition Engine (and require Windows).
 
-## MS Bot Framework
+The [windows release](https://github.com/NGRP/node-red-contrib-viseo/releases) of VISEO Bot Maker provide a default Node-RED flow with SARAH nodes to start quickly. Follow the [SARAH node's documentation](https://github.com/NGRP/node-red-contrib-viseo/tree/master/node-red-contrib-sarah).
+
+## Microsoft Bot Framework
+
+The VISEO Bot Maker provide a wrapper of [MS Bot Framework](https://dev.botframework.com/) which handles up to 12 different channels including Facebook, Skype and Slack.
+
+The [MS Bot Framework](https://dev.botframework.com/) will
+- translate channel message to generic message
+- forward messages to/from your server
+
+That's why your server MUST be available online throught an HTTPs connection.
+
+### Create a Microsoft Bot
+
 To get started, you first need to create an account for the MS Bot Framework (or sign in with your existing account).
 
 Then create a new bot.<br/>
@@ -18,22 +31,14 @@ To define your "messaging endpoint", edit your app settings and enter for `messa
 ```
 https://[your server url]/api/v1/messages
 ```
-The MS Bot Framework only accepts https URLs. If your server is not reachable by https yet, we advise you to follow the links below to enable https on your server.
-
-<ul>
-<li>[[ Advanced usage : HTTPS | Advanced-usage#https ]]</li>
-<li>[[ FAQ : SSL certificates | FAQ#ssl-certificates ]]</li>
-</ul> 
-
-<br/>
 
 Finally, you need to register your bot with Microsoft and generate an ***App Id*** and ***password***.<br/>
-The MS Bot Framework won't store the password for you so you need to save those elsewhere.
+The MS Bot Framework won't store the password for you so you need to save it somewhere.
 
-## Your bot server
+### Connect you Bot in Node-RED
+
 Now you must configure your server to receive messages.<br/>
 In your server UI (https://[your server url]/), add the following nodes to your flow.<br/><br/>
-
 
 ![flow example](https://github.com/NGRP/node-red-contrib-viseo/blob/master/node-red-contrib-botbuilder/doc/flow_example.png)
 <br/><br/>
@@ -48,8 +53,17 @@ Double-click on the `Bot Server` node and enter the ***App Id*** and ***Password
 
 Now your server is all set ! You can already test by going in your MS Bot Framework app and click on the "Test" button. This will open a webchat panel with which you can speak with your bot.
 
-## Add channels
+### Add channels
 You can now add your channels in the "Channels" tab (Facebook Messenger for instance) and follow the procedure explained in the form.
 
-## Other Channels
-Google Home, Alexa and We Chat will soon be supported by the framework too.
+## Custom Connectors
+
+_Work in Progress_
+
+The VISEO Bot Maker provides an open API to connect custom channels.
+
+- The [Bot Wrapper](https://github.com/NGRP/node-red-contrib-viseo/tree/master/node-red-contrib-bot-message) can build a Message from input Data then handle response from `Message` nodes
+- The [Dialog Flow](https://github.com/NGRP/node-red-contrib-viseo/tree/master/node-red-contrib-api-ai) (aka API.ai server) node is an implementation of the Bot Wrapper dedicated to Dialog Flow (and so Google Home)
+- The [WeChat](https://github.com/NGRP/node-red-contrib-viseo/tree/master/node-red-contrib-wechat) node is an implementation of the Bot Wrapper dedicated to WeChat (and chinese market)
+
+More implementation like Alexa are on the way. Implementations are performed aside customer projects.
