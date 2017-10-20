@@ -1,6 +1,5 @@
-Some Best Practices using VISEO Bot Framework
+Some Best Practices using VISEO Bot Maker
 
-# Using the Framework
 
 ## Nodes
 
@@ -50,16 +49,7 @@ Do not serve "secret" files _as is_ from `webapp/static/`. You should instead
 
 
 
-# Building a ChatBot 
-
-## Server
-
-In current version, only one BotBuilder server can be used for a given Node-RED instance.
-
-## Messages
-
-# Work processes
-## Multi-user editing in Node-RED
+## Team Work
 
 ## Versioning
 There are several reasons why you would want to version your project.
@@ -96,7 +86,4 @@ git add .
 git commit -m "Initial commit"
 git push -u origin master
 ```
-
-
-## Multi-environment handling
 
