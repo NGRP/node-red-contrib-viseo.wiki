@@ -161,7 +161,7 @@ The SSL protocol is required:
 A Reverse proxy is required:
 - to generate a (free) SSL Certificate with Let's Encrypt 
 - to provide a secure stream over HTTPs and WSs
-- to add custom routes
+- to serve static files
 
 Go to [[Advanced Settings|Advanced-usage]] to setup SSL and NGinx
 
