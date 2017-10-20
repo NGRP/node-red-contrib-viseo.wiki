@@ -147,16 +147,22 @@ Check that the app is launched:
 ```
 pm2 list
 ```
+
 If an error occurred, use the command line `pm2 log` for more information.
+Otherwise the server should be available at `http://ip-address:1880` (Remember to open the 1880 on you VM to access the webpage)
 
-## Further Reading
 
-The Node-RED server is now available at `http://ip-address:1880` Do not forget to open 1880 on you Virtual Machine.
+## SSL and Reverse Proxy
 
-Microsoft Bot Builder required an HTTPs connection. To go further you can:
-<ol>
-<li>[[ Enable LetsEncrypt SSL | FAQ#ssl-certificates ]]</li> 
-<li>[[ Setup NGINX as a reverse proxy | Advanced-usage#nginx-as-a-reverse-proxy ]]</li>
-<li>[[ Start your first bot | My-first-bot ]]</li>
-</ol>
+The SSL protocol is required:
+- to secrure the access to the Node-RED editor
+- to communicate with third party server like MS Bot Framework, Google Home, Alexa, etc ...
+
+A Reverse proxy is required:
+- to generate a (free) SSL Certificate with Let's Encrypt 
+- to provide a secure stream over HTTPs and WSs
+- to add custom routes
+
+Go to [[Advanced Settings|Advanced-usage]] to setup SSL and NGinx
+
 
