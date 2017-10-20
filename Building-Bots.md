@@ -76,7 +76,7 @@ The VISEO Bot Maker provides lots of nodes to manipulate and design conversation
 - **Computer Vision** like MS Cognitive Services, Google Vision, ... use AI to convert images into meaning
 - **Analytics** like FaceBook Analytics, Azure App Insight, ... forward bot behavior to dashboard to manage KPI.
 
-VISEO add and improves nodes for it's customers. For instance
+VISEO adds and improves nodes for it's customers while designing their bots.
 - the Salesforce node helps bots to retrieve data from salesforce to perform care level 1.
 - the Sensit node monitor IoT device to perform proactive actions
 
