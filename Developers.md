@@ -23,29 +23,6 @@ Node `Message` from `BotBuilder` package has improved features (see `marshall()`
 - translate all properties in curent bot language
 - use Mustache `some {{{mustach code}}} here`
 
-
-## Privacy
-
-The European Regulation for the Protection of Personal Data (**GDPR**) was adopted on April 27, 2016 after 4 years of involved negotiations. Being a directly applicable regulation in each of the Member States (that is, not requiring a national law to implement), it should enable the harmonization of the statutes having to do with the protection of personal data within the European Union and bring the principles of protection into line with the realities of the digital era. It will go into effect on May 25, 2018.
-
-See [this article about GDPR](https://blog.yeswehack.com/2017/03/15/european-regulation-for-the-protection-of-personal-data-and-data-security/)
-
-### Database
-
-NeDB Database file should be encrypted on the server to ensure security. Otherwise use trusted third party database like CosmoDB (Microsoft) or Firebase (Google).
-
-### Files
-
-Do not serve "secret" files _as is_ from `webapp/static/`. You should instead 
-- generate tokenized filename and/or check if user is logged.
-- or use cloud buckets like Amazon S3
-
-## Scalability
-
-In a Nutshell, Node-RED is an HTTP server (ExpressJS) developped by IBM and used to handle data from IoT sensors. It is also distributed on Raspbian (for Raspberry Pi) so it should correctly handle bot message as well.
-
-TBW: Load Balancer.
-
 ## Team Work
 
 ### Versioning
@@ -84,6 +61,29 @@ git add .
 git commit -m "Initial commit"
 git push -u origin master
 ```
+
+
+## Privacy
+
+The European Regulation for the Protection of Personal Data (**GDPR**) was adopted on April 27, 2016 after 4 years of involved negotiations. Being a directly applicable regulation in each of the Member States (that is, not requiring a national law to implement), it should enable the harmonization of the statutes having to do with the protection of personal data within the European Union and bring the principles of protection into line with the realities of the digital era. It will go into effect on May 25, 2018.
+
+See [this article about GDPR](https://blog.yeswehack.com/2017/03/15/european-regulation-for-the-protection-of-personal-data-and-data-security/)
+
+### Database
+
+NeDB Database file should be encrypted on the server to ensure security. Otherwise use trusted third party database like CosmoDB (Microsoft) or Firebase (Google).
+
+### Files
+
+Do not serve "secret" files _as is_ from `webapp/static/`. You should instead 
+- generate tokenized filename and/or check if user is logged.
+- or use cloud buckets like Amazon S3
+
+## Scalability
+
+In a Nutshell, Node-RED is an HTTP server (ExpressJS) developped by IBM and used to handle data from IoT sensors. It is also distributed on Raspbian (for Raspberry Pi) so it should correctly handle bot message as well.
+
+TBW: Load Balancer.
 
 
 
