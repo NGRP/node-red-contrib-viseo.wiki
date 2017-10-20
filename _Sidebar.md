@@ -1,28 +1,19 @@
 ## [[Overview | Home ]]
-## [[Getting started | Getting started ]]
-&nbsp;[[ Installation | Getting-started#user-content-installation ]]
-
-[[ Configuration | Getting-started#configuration ]]
-
-[[ Running | Getting-started#running ]]
-## [[My first bot | My-first-bot ]]
-## [[ Advanced usage | Advanced-usage ]]
-
-[[ HTTPS | Advanced-usage#https ]]
-
-[[ Reverse proxy | Advanced-usage#nginx-as-a-reverse-proxy ]]
-
-[[ Monitoring | Advanced-usage#monitoring ]]
-
-[[ Docker | Advanced-usage#docker ]]
-
-## [[ Best practices | Best practices ]]
-&nbsp;[[ Using the framework | Best-practices#using-the-framework ]]
-
-[[ Building a chatbot | Best-practices#building-a-chatbot ]]
-
-[[ Work processes | Best-practices#work-processes ]]
-
+## [[Getting Started  | Getting-started ]]
+-  [[ Virtual Machine | Getting-started#create-a-virtual-machine ]]
+-  [[ Installation    | Getting-started#install-the-server ]]
+-  [[ Configuration   | Getting-started#configure-the-viseo-bot-maker ]]
+-  [[ Running         | Getting-started#run-the-node-red-server ]]
+## [[ Advanced Usages | Advanced-Usages]]
+-  [[ SSL & NGINX     | Advanced-Usages#ssl-and-nginx ]]
+-  [[ Monitoring      | Advanced-Usages#monitoring ]]
+-  [[ Docker          | Advanced-Usages#docker ]]
+## [[Building Bots    | Building-bots ]]
+-  [[ SARAH           | Building-bots#sarah ]]
+-  [[ MS Bot Builder  | Building-bots ]]
+## [[ Developers  | Best practices ]]
+-  [[ The framework   | Best-practices#using-the-framework ]]
+-  [[ A chatbot | Best-practices#building-a-chatbot ]]
+-  [[ Work processes | Best-practices#work-processes ]]
 ## [[ My first node | My-first-node ]]
-
 ## [[ FAQ | FAQ ]]
