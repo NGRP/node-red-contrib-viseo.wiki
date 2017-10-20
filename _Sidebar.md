@@ -11,7 +11,7 @@
 ## [[Building Bots    | Building-bots ]]
 -  [[ SARAH           | Building-bots#sarah ]]
 -  [[ MS Bot Builder  | Building-bots#microsoft-bot-framework ]]
--  [[ Custom (GoogleHome) | Building-bots#custom-connectors ]]
+-  [[ GoogleHome, Wechat, ... | Building-bots#custom-connectors ]]
 ## [[ Developers      | Best practices ]]
 -  [[ The framework   | Best-practices#using-the-framework ]]
 -  [[ A chatbot       | Best-practices#building-a-chatbot ]]
