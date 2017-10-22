@@ -42,10 +42,10 @@ A [set of Node-RED modules](https://github.com/NGRP/node-red-contrib-viseo) (thi
 You should have the following files:
 
 ```
-viseo-bot-maker/
--- bot-framework/
+mybot/
+-- framework/
 ---- node_modules/ <== (installed by package.json)
--- bot-template/   <== (aka your bot)
+-- bot/            <== (aka your bot)
 ---- data/         <== (all bot's data)
 ```
 
@@ -56,7 +56,7 @@ The [VISEO BOT Maker](https://github.com/NGRP/viseo-bot-template) relies on [Nod
 You can install it by typing the following commands: 
 
 ```
-mkdir ~/[bot] && cd ~/[bot]
+mkdir ~/mybot && cd ~/mybot
 wget https://github.com/NGRP/node-red-viseo-bot/archive/master.zip
 unzip master.zip
 mv node-red-viseo-bot-master framework
@@ -74,7 +74,7 @@ We provide a [template](http://bot.viseo.io) to easily get started with a Chat b
 
 This template can be installed by using the following command lines
 `````
-cd ..
+cd ~/mybot
 wget https://github.com/NGRP/viseo-bot-template/archive/master.zip
 unzip master.zip
 mv viseo-bot-template-master bot
@@ -99,7 +99,7 @@ node -e "console.log(require('bcryptjs').hashSync(process.argv[1], 8));" your-pa
 Copy the resulting hash.
 Then edit your `config.js` file:
 ```
-cd ~/[bot]/bot/conf/
+cd ~/mybot/bot/conf/
 vim config.js
 ```
 Search for the following lines, change the username and paste the password:
@@ -126,13 +126,13 @@ The template contains 2 scripts using PM2. To launch the bot: `start.sh` and `st
 
 On Unix or Mac:
 ```
-../bot-framework/start.sh -p 1880 --env dev --credential-secret secret-password MyFirstBot
+../framework/start.sh -p 1880 --env dev --credential-secret MySecret MyFirstBot
 ```
 
 Usage:
 ````
-cd [path to bot]
-bash [path to framework]/start.sh [ -p port ] [ --url http://url ] [ --docker ] --env [ dev|prod ] [ --credential-secret passphrase ] Appname
+cd cd ~/mybot/bot
+bash ../framework/start.sh [ -p port ] [ --url http://url ] [ --docker ] --env [ dev|prod ] [ --credential-secret passphrase ] Appname
 ````
 
 The parameters for these scripts are as follows:
