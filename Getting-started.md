@@ -122,16 +122,17 @@ In the same file, you can also change the `server.host` value to match your bot 
 
 ## Run the Node-RED Server
 
-The template contains 2 scripts using PM2. To launch the bot: `start.sh` and `start.bat`
+The template contains 2 scripts using PM2: `start.sh` and `start.bat`. You **MUST** call these script **FROM** bot directory `~/mybot/bot`
 
 On Unix or Mac:
 ```
+cd ~/mybot/bot
 ../framework/start.sh -p 1880 --env dev --credential-secret MySecret MyFirstBot
 ```
 
 Usage:
 ````
-cd cd ~/mybot/bot
+cd ~/mybot/bot
 bash ../framework/start.sh [ -p port ] [ --url http://url ] [ --docker ] --env [ dev|prod ] [ --credential-secret passphrase ] Appname
 ````
 
