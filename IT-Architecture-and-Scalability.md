@@ -38,7 +38,7 @@ When a Message perform a prompt, a callback is stored **in memory** to jump to t
 ### SSL Certificate
 
 The front server MUST expose an endpoint sercured by an HTTPs certificate.
-- A subdomain MUST be bind to server IP address
+- A subdomain MUST bind to server IP to be able to add a certificate
 - [Let's Encrypt](https://certbot.eff.org/) is a free easy option to [[generate a certificate | Advanced-Usages#ssl-and-nginx]]
 
 
