@@ -1,7 +1,5 @@
 Best practices for developers using VISEO Bot Maker. 
 
-## Developments
-
 ### Naming and Scope
 
 - All packages should be named `node-red-contrib-viseo-*` to scope and find libraries.
