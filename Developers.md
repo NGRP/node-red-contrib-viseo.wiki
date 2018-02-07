@@ -21,6 +21,6 @@ Node `Message` from `BotBuilder` package has improved features (see `marshall()`
 - translate all properties in curent bot language
 - use Mustache `some {{{mustach code}}} here`
 
-## Developing new Nodes
+## Getting Started
 
 - [[My first node | My-first-node]]
