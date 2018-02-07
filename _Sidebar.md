@@ -14,6 +14,6 @@
 -  [[GoogleHome, Wechat, ... | Building-bots#custom-connectors]]
 ## Cookbook
 -  [[IT Architecture | IT-Architecture-and-Scalability]]
--  [[Privacy & GDPR  | Privacy-&-GDPR]]
+-  [[Privacy & GDPR  | Privacy-and-GDPR]]
 -  [[Developers      | Developers]]
 ## [[FAQ | FAQ]]
