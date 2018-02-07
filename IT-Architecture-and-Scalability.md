@@ -27,6 +27,16 @@ Messages from chatbot client (like Messenger, GoogleHome, Alexa, Website, ...) a
 
 ![Architecture](https://github.com/NGRP/node-red-contrib-viseo/raw/master/doc/architecture.png)
 
+A single server with NGinx and Let's Encrypt can handle a chatbot on an HTTPs pipe. Otherwise a Failover can be setup to default on a backup server.
+
+Firewalls can't filter IP address from Bot Framework but communication is also secured.
+
+Database As A Service like [Azure CosmoDB](https://azure.microsoft.com/fr-fr/services/cosmos-db/) is a good option to handle scalability.
+
+### Load Balancer
+
+When a Message perform a prompt, a callback is stored **in memory** to jump to the next message later. So IP/Session affinity is required for an architecture with a LoadBalancer. On Azure you should use Traffic Manager and an Application Gateway.
+
 
 ## Scalability
 
@@ -44,15 +54,7 @@ Running Gatling with 500 users with an Azure Standard DS2 v2 (2 vcpus, 7 GB memo
 - The server do not crash
 - If the flow perform heavy action like HTTP request it will downgrade the results
 
-### Load Balancer
 
-When a Message perform a prompt, a callback is stored **in memory** to jump to the next message later. So IP/Session affinity is required for an architecture with a LoadBalancer.
-
-On Azure you should use a:
-- Azure Traffic Manager to handle FailOver
-- Application Gateway to perform smart session affinity
-
-You should also use Database As A Service like [Azure CosmoDB](https://azure.microsoft.com/fr-fr/services/cosmos-db/) to handle scalability.
 
 ## Versioning
 
