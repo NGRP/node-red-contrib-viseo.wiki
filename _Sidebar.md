@@ -12,8 +12,8 @@
 -  [[ SARAH           | Building-bots#sarah ]]
 -  [[ MS Bot Builder  | Building-bots#microsoft-bot-framework ]]
 -  [[ GoogleHome, Wechat, ... | Building-bots#custom-connectors ]]
-## [[ Developers      | Developers ]]
--  [[ Privacy & Scalability | Developers#privacy]]
--  [[ Best Practices  | Developers#node-development ]]
--  [[ My First Node   | My-first-node ]]
+## Cookbook
+-  [[ IT Architecture | IT-Architecture-and-Scalability ]]
+-  [[ Privacy & GDPR  | Privacy-&-GDPR ]]
+-  [[ Developers      | Developers ]]
 ## [[ FAQ | FAQ ]]
