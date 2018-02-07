@@ -4,7 +4,22 @@ The [VISEO Bot Maker](http://bot.viseo.io) is a NodeJS web server built on top o
 
 ## Hardware
 
+Average chatbots use about 500Mb of RAM and a single vCPU. Developpment server should target this configuration whereas production server should have at least 2 vCPU in order to handle other process and monitor the VM.
 
+### Development
+
+- Any computer (Linux, Mac, PC) running NodeJS 
+- few hundred Mb of Memory 
+- few Gb of disk.
+
+A development environment like [Visual Studio Code](https://code.visualstudio.com/) and GIT should also be installed.
+
+### Production VM
+
+- OS: Any Linux (Ubuntu 14 or 16)
+- Processor: 2 vCPU (1 for NodeJS, 1 for monitoring)
+- Memory: 1.5Gb (the process use average 500Mb) 
+- Disk: 10Gb
 
 
 ## Scalability
