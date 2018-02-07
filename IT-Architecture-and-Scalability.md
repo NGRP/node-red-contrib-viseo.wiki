@@ -2,11 +2,16 @@ The [VISEO Bot Maker](http://bot.viseo.io) is a NodeJS web server built on top o
 
 
 
-## Hardware & Scalability
+## Hardware
 
-In a Nutshell, Node-RED is an HTTP server (ExpressJS) developped by IBM and used to handle data from IoT sensors. It is also distributed on Raspbian (for Raspberry Pi) so it should correctly handle bot message as well.
 
-### Gatling
+
+
+## Scalability
+
+In a Nutshell, Node-RED is an HTTP server (ExpressJS) used to handle data from IoT sensors. It is also distributed on Raspbian (for Raspberry Pi). It is designed to handle a lot of incoming message.
+
+#### Gatling
 
 Running Gatling with 500 users with an Azure Standard DS2 v2 (2 vcpus, 7 GB memory), on a Node-RED with a 5 questions Message flow will **handle 60req/s**
 
