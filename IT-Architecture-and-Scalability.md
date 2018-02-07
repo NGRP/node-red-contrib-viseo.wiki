@@ -29,9 +29,7 @@ Messages from chatbot client (like Messenger, GoogleHome, Alexa, Website, ...) a
 
 A single server with NGinx and Let's Encrypt can handle a chatbot on an HTTPs pipe. Otherwise a Failover can be setup to default on a backup server.
 
-Firewalls can't filter IP address from Bot Framework but communication is also secured.
-
-Database As A Service like [Azure CosmoDB](https://azure.microsoft.com/fr-fr/services/cosmos-db/) is a good option to handle scalability.
+Firewalls can't filter IP address from Bot Framework but communication is also secured. Database As A Service like [Azure CosmoDB](https://azure.microsoft.com/fr-fr/services/cosmos-db/) is a good option to handle scalability.
 
 ### Load Balancer
 
