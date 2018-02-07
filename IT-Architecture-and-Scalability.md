@@ -21,6 +21,8 @@ A development environment like [Visual Studio Code](https://code.visualstudio.co
 - Memory: 1.5Gb (the process use average 500Mb) 
 - Disk: 10Gb
 
+## Infrastructure (IaaS)
+
 
 ## Scalability
 
