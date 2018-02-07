@@ -37,6 +37,12 @@ Database As A Service like [Azure CosmoDB](https://azure.microsoft.com/fr-fr/ser
 
 When a Message perform a prompt, a callback is stored **in memory** to jump to the next message later. So IP/Session affinity is required for an architecture with a LoadBalancer. On Azure you should use Traffic Manager and an Application Gateway.
 
+### SSL Certificate
+
+The front server MUST expose an endpoint sercured by an HTTPs certificate.
+- A subdomain MUST be bind to server IP address
+- [Let's Encrypt](https://certbot.eff.org/) is a free easy option to [[generate a certificate | Advanced-Usages#ssl-and-nginx]]
+
 
 ## Scalability
 
