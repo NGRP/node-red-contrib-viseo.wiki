@@ -41,6 +41,15 @@ The front server MUST expose an endpoint sercured by an HTTPs certificate.
 - A subdomain MUST bind to server IP to be able to add a certificate
 - [Let's Encrypt](https://certbot.eff.org/) is a free easy option to [[generate a certificate | Advanced-Usages#ssl-and-nginx]]
 
+### Monitoring 
+
+Cloud platform provide monitoring of their architecture stack. Otherwise it is recommended to setup monitoring of:
+- Server availability
+- Server vitals (Memory, CPU, ...)
+- NodeJS status (like PM2 and Keymetrics)
+- SSL, DDOS, etc...
+
+For intense ChatBot usage it is recommanded to perform benchmarks: Stresstest, Pentest, ...
 
 ## Scalability
 
