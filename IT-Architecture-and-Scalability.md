@@ -21,7 +21,11 @@ A development environment like [Visual Studio Code](https://code.visualstudio.co
 - Memory: 1.5Gb (the process use average 500Mb) 
 - Disk: 10Gb
 
-## Infrastructure (IaaS)
+## Architecture
+
+Messages from chatbot client (like Messenger, GoogleHome, Alexa, Website, ...) are sent to Bot Proxy (like MSBotFramework, DialogFlow, Amazon) then redirected to the VISEO Bot Builder. Proxies handle communication with multiple channels.
+
+![Architecture](https://github.com/NGRP/node-red-contrib-viseo/raw/master/doc/architecture.png)
 
 
 ## Scalability
