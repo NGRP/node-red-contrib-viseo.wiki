@@ -1,6 +1,6 @@
 The [VISEO Bot Maker](http://bot.viseo.io) is a NodeJS web server built on top of [IBM Node-RED](https://nodered.org) to build a conversation flow. Node-RED use nodes to communicate with 3rd Party APIs using standard protocole HTTPs, WSS, File System, ...
 
-
+![Framework](https://github.com/NGRP/node-red-contrib-viseo/raw/master/doc/framework.png)
 
 ## Hardware
 
