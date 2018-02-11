@@ -18,6 +18,8 @@ All server backup should be perform with state of the art process.
 
 The conversation flow (and other datas) should be stored in a secured GIT in order to handle revision and helps migration from development to qualification to production.
 
+All credential data are crypted in a dedicated files scoped to a given server state. The cryptographic key MUST NOT be store in the GIT.
+
 ### Files
 
 Do not serve "secret" files _as is_ from `webapp/static/`. You should instead 
