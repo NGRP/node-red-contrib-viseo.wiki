@@ -68,10 +68,12 @@ The communication between 3rd Party APIs and Node-RED **MUST** use HTTPs.
 
 ### Microsoft
 
+Most Microsoft APIs can be geolocated in a Europe region.
+
 #### Bot Framework
 
-- Communication between the Node-RED server and Microsoft is secured with an HTTPs Connexion. 
-- An OAuth Token is exchange in internal APIs to avoid man in the middle attacks. 
+- Communication between the Node-RED server and Microsoft is secured in HTTPs. 
+- A Token is exchange in internal APIs to avoid man in the middle attacks. 
 - Microsoft front end is designed to handle various attacks like DDOS. 
 - Microsoft servers are scalable, there is no dedicated IP Address to filter with a Firewall
 
