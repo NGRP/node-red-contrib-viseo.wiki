@@ -2,7 +2,7 @@ The European Regulation for the Protection of Personal Data (**GDPR**) was adopt
 
 See [this article about GDPR](https://blog.yeswehack.com/2017/03/15/european-regulation-for-the-protection-of-personal-data-and-data-security/)
 
-### Vocal Assistant
+### Vocal Assistant & AI
 
 In order to process “personal data,” companies must obtain opt-in consent from users:
 
