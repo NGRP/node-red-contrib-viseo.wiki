@@ -104,11 +104,16 @@ Bot Service will (before the GDPR date in May) operate as a Data Processor from 
 - DirectLine/Webchat cache conversation for up to 24 hours for reliable delivery in the region for the directline instance. Ie: Europe.directline.botframework.com would cache those results in Europe, encrypted on a per-bot, per-conversation basis.
 - Bot Service is a global azure service (from a channel connectors perspective data).  Bot registration data and metadata about conversations for example is kept in the US and cached next to the regional deployments.
 
-
 #### LUIS
 
 - All the LUIS conversations are stored in Microsoft data centers. Microsoft is following bot framework steps and working on being data processor from GDRP perspective.
 - `&log=false` to with every endpoint request to disable logging
+
+#### Cognitive Services
+
+> Data that is sent to the Cognitive Services is treated differently than other customer data. Microsoft may use Cognitive Services data to improve Microsoft products and services. For example, we may use content that you provide to the Cognitive Services to improve our underlying algorithms and models over time. To do that, we may retain Cognitive Services data after you are no longer using the services. Further information is provided on this page and the Cognitive Services section of the Online Services Terms.
+
+- An important note about GDPR and Microsoft Cognitive Services : Microsoft Cognitive Services are committed to GDPR compliance across our cloud services when enforcement begins on May 25, 2018
 
 ### Google
 
