@@ -113,7 +113,7 @@ Bot Service will (before the GDPR date in May) operate as a Data Processor from 
 
 > Data that is sent to the Cognitive Services is treated differently than other customer data. Microsoft may use Cognitive Services data to improve Microsoft products and services. For example, we may use content that you provide to the Cognitive Services to improve our underlying algorithms and models over time. To do that, we may retain Cognitive Services data after you are no longer using the services. Further information is provided on this page and the Cognitive Services section of the Online Services Terms.
 
-- An important note about GDPR and Microsoft Cognitive Services : Microsoft Cognitive Services are committed to GDPR compliance across our cloud services when enforcement begins on May 25, 2018
+- An important note about GDPR and Microsoft Cognitive Services : [Microsoft Cognitive Services are committed to GDPR](https://blogs.microsoft.com/on-the-issues/2017/02/15/get-gdpr-compliant-with-the-microsoft-cloud/) compliance across our cloud services when enforcement begins on May 25, 2018
 
 ### Google
 
