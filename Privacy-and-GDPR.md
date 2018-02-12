@@ -82,4 +82,6 @@ Most Microsoft APIs can be geolocated in a Europe region.
 
 ### Google
 
+Google explain in a [dedicated document](https://www.google.com/cloud/security/gdpr/) all the efforts done to be compliant with GDPR for Google Cloud Platform (GCP) and Google Suite (GSuite). Google also update it's [data processing terms](https://cloud.google.com/terms/data-processing-terms) (see section 10)
+
 #### DialogFlow
