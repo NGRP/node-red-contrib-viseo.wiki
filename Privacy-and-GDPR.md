@@ -24,7 +24,7 @@ There’s currently a lack of clarity about what will be specifically required f
 
 ### BackOffice
 
-The conversation flow is designed with the Node-RED UI.
+The conversation flow is designed with the IBM Node-RED UI.
 - The UI is secured by an HTTPs access
 - The UI is secured by a BCrypt password 
 - The UI can be disabled in production.
