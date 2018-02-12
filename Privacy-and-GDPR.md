@@ -98,8 +98,16 @@ Most Microsoft APIs can be geolocated in a Europe region.
 - Microsoft front end is designed to handle various attacks like DDOS. 
 - Microsoft servers are scalable, there is no dedicated IP Address to filter with a Firewall
 
-#### Cognitive Services
+Bot Service will (before the GDPR date in May) operate as a Data Processor from a GDPR perspective.
 
+- Neither Bot Framework nor Bot Service use chat data for service improvement.  A record of the success or fail, timing, etc. metrics for messages sent is kept through the service, but none of the message content itself.
+- Bot Service is a global azure service (from a channel connectors perspective data).  Bot registration data and metadata about conversations for example is kept in the US and cached next to the regional deployments.
+
+
+#### LUIS
+
+- All the LUIS conversations are stored in Microsoft data centers. Microsoft is following bot framework steps and working on being data processor from GDRP perspective.
+- `&log=false` to with every endpoint request to disable logging
 
 ### Google
 
