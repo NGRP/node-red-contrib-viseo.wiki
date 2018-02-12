@@ -85,3 +85,6 @@ Most Microsoft APIs can be geolocated in a Europe region.
 Google explain in a [dedicated document](https://www.google.com/cloud/security/gdpr/) all the efforts done to be compliant with GDPR for Google Cloud Platform (GCP) and Google Suite (GSuite). Google also update it's [data processing terms](https://cloud.google.com/terms/data-processing-terms) (see section 10)
 
 #### DialogFlow
+
+As of 22/11/2017, Dialogflow Enterprise Edition is covered by the Google Cloud Platform Terms of Service, including the Data Privacy and Security Terms. Enterprise Edition users are also eligible for Cloud Support packages, and the Enterprise Edition will soon provide SLAs with committed availability levels.
+
