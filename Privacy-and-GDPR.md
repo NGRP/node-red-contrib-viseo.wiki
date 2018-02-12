@@ -100,7 +100,8 @@ Most Microsoft APIs can be geolocated in a Europe region.
 
 Bot Service will (before the GDPR date in May) operate as a Data Processor from a GDPR perspective.
 
-- Neither Bot Framework nor Bot Service use chat data for service improvement.  A record of the success or fail, timing, etc. metrics for messages sent is kept through the service, but none of the message content itself.
+- Neither Bot Framework nor Bot Service use chat data for service improvement.  A record of the success or fail, timing, etc. metrics for messages sent is kept through the service, but none of the message content itself with the exception of DirectLine/Webchat.
+- DirectLine/Webchat cache conversation for up to 24 hours for reliable delivery in the region for the directline instance. Ie: Europe.directline.botframework.com would cache those results in Europe, encrypted on a per-bot, per-conversation basis.
 - Bot Service is a global azure service (from a channel connectors perspective data).  Bot registration data and metadata about conversations for example is kept in the US and cached next to the regional deployments.
 
 
