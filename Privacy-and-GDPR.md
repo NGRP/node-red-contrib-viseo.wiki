@@ -16,7 +16,7 @@ There’s no explicit mention of smart speakers in the GDPR documentation. Howev
 
 Most consumer-facing AI technologies, including smart speakers and self-driving cars, will require explicit opt-in consent in Europe. For Echo or Home, it might be as simple as a verbal statement played upon setup, which asks for the owner to OK use of his or her personal data. Alternatively, there might need to be ongoing or periodic disclosures and consent.
 
-There’s currently a lack of clarity about what will be specifically required from smart speaker makers. We’ll likely see some guidance, however, from the EU or NGOs in the next several months. The consumer question will be: how do I feel about a third-party recording device in my home?
+There’s currently a lack of clarity about what will be specifically required from smart speaker makers. 
 
 
 
