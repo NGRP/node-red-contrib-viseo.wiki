@@ -82,13 +82,16 @@ Thirds Party APIs provides statistics and analytics dashboard BUT data should be
 
 ## REST APIs
 
-The communication between 3rd Party APIs and Node-RED **MUST** use HTTPs. 
+The communication between 3rd party APIs and Node-RED **MUST** use HTTPs. 
+The data privacy policy of these services must be available and accepted while setting up the service.
 
 ### Microsoft
 
 Most Microsoft APIs can be geolocated in a Europe region.
 
 #### Bot Framework
+
+> Microsoft will treat personal information or data it receives from you or your App Integration as described in the Microsoft Privacy Statement, as updated from time to time (http://go.microsoft.com/fwlink/?LinkId=521839  or successor location). With respect to any personal information subject to the European Union General Data Protection Regulation (GDPR) that is processed in connection with these Terms, for purposes of the GDPR, you agree that you and Microsoft are independent data controllers. You agree to comply with all relevant parts of the GDPR.
 
 - Communication between the Node-RED server and Microsoft is secured in HTTPs. 
 - A Token is exchange in internal APIs to avoid man in the middle attacks. 
