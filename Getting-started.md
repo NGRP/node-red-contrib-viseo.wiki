@@ -164,6 +164,6 @@ A Reverse proxy is required:
 - to provide a secure stream over HTTPs and WSs
 - to serve static files
 
-Go to [[Advanced Settings|Advanced-usage]] to setup SSL and NGinx
+Go to [[Advanced Settings|Advanced-Usages]] to setup SSL and NGinx
 
 
