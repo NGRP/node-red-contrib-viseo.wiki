@@ -91,6 +91,8 @@ Most Microsoft APIs can be geolocated in a Europe region.
 
 > Microsoft will treat personal information or data it receives from you or your App Integration as described in the Microsoft Privacy Statement, as updated from time to time (http://go.microsoft.com/fwlink/?LinkId=521839  or successor location). With respect to any personal information subject to the European Union General Data Protection Regulation (GDPR) that is processed in connection with these Terms, for purposes of the GDPR, you agree that you and Microsoft are independent data controllers. You agree to comply with all relevant parts of the GDPR.
 
+**Effective Dec. 13, 2017, [Azure Services terms](https://azure.microsoft.com/fr-fr/support/legal/), including the [Online Services Terms](http://www.microsoftvolumelicensing.com/DocumentSearch.aspx?Mode=3&DocumentTypeId=31) apply to Bot Framework.**
+
 #### Bot Framework
 
 - Communication between the Node-RED server and Microsoft is secured in HTTPs. 
@@ -121,5 +123,7 @@ Google explain in a [dedicated document](https://www.google.com/cloud/security/g
 
 #### DialogFlow
 
-As of 22/11/2017, Dialogflow Enterprise Edition is covered by the Google Cloud Platform Terms of Service, including the Data Privacy and Security Terms. Enterprise Edition users are also eligible for Cloud Support packages, and the Enterprise Edition will soon provide SLAs with committed availability levels.
+Terms of [DialogFlow Standard Edition](https://dialogflow.com/terms-and-privacy)
+
+As of 22/11/2017, Google introduced Dialogflow Enterprise Edition, covered by the [Google Cloud Platform Terms of Service](https://cloud.google.com/terms/), including the Data Privacy and Security Terms. Enterprise Edition users are also eligible for Cloud Support packages, and the Enterprise Edition will soon provide SLAs with committed availability levels.
 
