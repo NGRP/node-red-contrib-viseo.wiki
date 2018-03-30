@@ -67,6 +67,8 @@ Node-RED's settings provides an option to control log level, files, ...
 - Developers should also be careful of data written in logs
 - IT should also rotate or delete log's files.
 
+PM2 provides log management system. Logs can be flushed by CLI.
+
 ### Database
 
 - NeDB Database file should be encrypted on the server to ensure security. 
