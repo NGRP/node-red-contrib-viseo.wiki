@@ -129,3 +129,6 @@ Terms of [DialogFlow Standard Edition](https://dialogflow.com/terms-and-privacy)
 
 As of 22/11/2017, **Google introduced Dialogflow Enterprise Edition, covered by the [Google Cloud Platform Terms of Service](https://cloud.google.com/terms/), including the Data Privacy and Security Terms**. Enterprise Edition users are also eligible for Cloud Support packages, and the Enterprise Edition will soon provide SLAs with committed availability levels.
 
+Depending on your agent, conversation logs could include personally identifiable or confidential information and your agent may need to comply with legal or other restrictions. To help with this, [you can disable logging](https://dialogflow.com/docs/training#disabling_interaction_l) for your agent in its settings.
+
+
