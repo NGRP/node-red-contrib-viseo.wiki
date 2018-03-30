@@ -125,5 +125,5 @@ Google explain in a [dedicated document](https://www.google.com/cloud/security/g
 
 Terms of [DialogFlow Standard Edition](https://dialogflow.com/terms-and-privacy)
 
-As of 22/11/2017, Google introduced Dialogflow Enterprise Edition, covered by the [Google Cloud Platform Terms of Service](https://cloud.google.com/terms/), including the Data Privacy and Security Terms. Enterprise Edition users are also eligible for Cloud Support packages, and the Enterprise Edition will soon provide SLAs with committed availability levels.
+As of 22/11/2017, **Google introduced Dialogflow Enterprise Edition, covered by the [Google Cloud Platform Terms of Service](https://cloud.google.com/terms/), including the Data Privacy and Security Terms**. Enterprise Edition users are also eligible for Cloud Support packages, and the Enterprise Edition will soon provide SLAs with committed availability levels.
 
