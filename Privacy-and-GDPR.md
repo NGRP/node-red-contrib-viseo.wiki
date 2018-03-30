@@ -131,4 +131,7 @@ As of 22/11/2017, **Google introduced Dialogflow Enterprise Edition, covered by 
 
 Depending on your agent, conversation logs could include personally identifiable or confidential information and your agent may need to comply with legal or other restrictions. To help with this, [you can disable logging](https://dialogflow.com/docs/training#disabling_interaction_l) for your agent in its settings.
 
+#### ChatBase
+
+TBW.
 
