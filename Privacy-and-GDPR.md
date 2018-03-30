@@ -89,9 +89,11 @@ The data privacy policy of these services must be available and accepted while s
 
 Most Microsoft APIs can be geolocated in a Europe region.
 
-> Microsoft will treat personal information or data it receives from you or your App Integration as described in the Microsoft Privacy Statement, as updated from time to time (http://go.microsoft.com/fwlink/?LinkId=521839  or successor location). With respect to any personal information subject to the European Union General Data Protection Regulation (GDPR) that is processed in connection with these Terms, for purposes of the GDPR, you agree that you and Microsoft are independent data controllers. You agree to comply with all relevant parts of the GDPR.
+> Microsoft will treat personal information or data it receives from you or your App Integration as described in the [Microsoft Privacy Statement](http://go.microsoft.com/fwlink/?LinkId=521839), as updated from time to time With respect to any personal information subject to the European Union General Data Protection Regulation (GDPR) that is processed in connection with these Terms, for purposes of the GDPR, you agree that you and Microsoft are independent data controllers. You agree to comply with all relevant parts of the GDPR.
 
 **Effective Dec. 13, 2017, [Azure Services terms](https://azure.microsoft.com/fr-fr/support/legal/), including the [Online Services Terms](http://www.microsoftvolumelicensing.com/DocumentSearch.aspx?Mode=3&DocumentTypeId=31) apply to Bot Framework.**
+
+Here is the [Microsoft statement about GDPR](https://www.microsoft.com/fr-fr/trustcenter/privacy/gdpr)
 
 #### Bot Framework
 
