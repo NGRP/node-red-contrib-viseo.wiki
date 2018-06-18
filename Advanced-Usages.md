@@ -119,6 +119,9 @@ The VISEO Bot Maker provides connection to NoSQL ([NeDB](https://github.com/loui
 
 If you choose MongoDB, we advise the following steps.
 
+### Install MongoDB
+The documentation to install Ubuntu is [here](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/)
+
 ### Allow external connection if running MongoDb on a different server
 By default, MongoDB can only be reached as localhost.
 
