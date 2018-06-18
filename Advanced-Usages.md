@@ -185,7 +185,13 @@ security:
   authorization: enabled 
 ```
 ### Create your collection indexes
+To better your performances, create your [indexes](https://docs.mongodb.com/manual/indexes/)
 
+In mongo shell it goes like this:
+```
+db.createCollection('collection');
+db.collection.createIndex( { field: 1 }, { unique: false } );
+```
 
 ## Docker
 
