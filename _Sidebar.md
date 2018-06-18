@@ -7,6 +7,7 @@
 ## [[Advanced Usages | Advanced-Usages]]
 -  [[SSL & NGINX     | Advanced-Usages#ssl-and-nginx]]
 -  [[Monitoring      | Advanced-Usages#monitoring]]
+-  [[MongoDB         | Advanced-Usages#mongodb]]
 -  [[Docker          | Advanced-Usages#docker]]
 ## [[Building Bots   | Building-bots]]
 -  [[SARAH           | Building-bots#sarah]]
