@@ -132,6 +132,8 @@ net:
 
 ### Create db users
 In mongo shell, create your admin user as well as an applicative user with restricted access rights.
+
+You can create your [mongo shell script](https://docs.mongodb.com/manual/tutorial/write-scripts-for-the-mongo-shell/) with the content below:
 ```
 loginAdmin = "your-admin";
 passwordAdmin = "admin-password";
@@ -168,8 +170,21 @@ try {
 	print(err);
 }
 ```
-### Enable security
 
+If your MongoDB is on a distant server, you can run your script as such:
+```
+mongo [ip]:[port]/admin myscript.js
+```
+### Enable security
+Once you have created your users you should enable security. 
+
+It is highly recommended if you have allowed external connections.
+On the MongoDB server, edit /etc/mongod.conf
+```
+security: 
+  authorization: enabled 
+```
+### Create your collection indexes
 
 
 ## Docker
