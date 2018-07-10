@@ -70,7 +70,7 @@ Now the certificate is available, update the Nginx configuration. If you use the
 
 ```
 sudo rm /etc/nginx/sites-available/mydomain.com
-sudo ln -s /etc/nginx/sites-available/mydomain.com ~/[bot]/bot/conf/nginx.conf
+sudo ln -s ~/[bot]/bot/conf/nginx.conf /etc/nginx/sites-available/mydomain.com 
 sudo nano ~/[bot]/bot/conf/nginx.conf
 ```
 Then restart Nginx `sudo service nginx restart`.
