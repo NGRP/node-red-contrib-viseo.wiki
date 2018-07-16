@@ -40,16 +40,10 @@ You should set git to ignore automatically generated/downloaded files.
 Create the .gitignore file and insert the following lines: 
 ```
 node_modules
-node-red/*
 
 data/.*
 data/*.db
 data/*.log
-```
-
-We also recommend that you do not save changes to conf files that are environment specific:
-```
-git update-index --skip-worktree data/config.json data/node-red-config.js start.sh
 ```
 
 Now you can add your files to your repository and push to the server.
