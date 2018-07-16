@@ -22,7 +22,7 @@ Node `Message` from `BotBuilder` package has improved features (see `marshall()`
 - use Mustache `some {{{mustach code}}} here`
 
 
-## Versioning
+### Versioning
 
 There are several reasons why you would want to version your project.
 It enables you to keep track of the history of your flow and nodes, it acts as a backup and it will facilitate publishing actions.
@@ -59,6 +59,21 @@ git commit -m "Initial commit"
 git push -u origin master
 ```
 
-## Getting Started
+### Environment based configuration
+
+You might want your configurations to adapt to the environment your project runs under.
+For example if you use NLP nodes, you would want all your NLP nodes to use the same NLP configuration but this configuration should be different from DEV to PROD to avoid conflicts between versions.
+
+To handle that we take advantage of the [credentials feature of Node-RED](https://nodered.org/docs/creating-nodes/credentials). Credentials are loaded in their own file (not flows.json) and the VISEO Bot Maker choses this file depending on the NODE_ENV environment variable.
+
+Let's say you have run your project under **dev** and **prod**, you should find in your data directory:
+- flows_cred_dev.json
+- flows_cred_prod.json
+
+Any new environment you would want to run your project under, a new empty file will be created for credentials and you will need to write it through the Node-RED web interface.
+
+Please read the documentation for [credentials in Node-RED](https://nodered.org/docs/creating-nodes/credentials) for further explanation about credentials specificities.
+
+### Getting Started
 
 - [[My first node | My-first-node]]
