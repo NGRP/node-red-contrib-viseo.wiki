@@ -111,13 +111,30 @@ Search for the following lines, change the username and paste the password:
         password: "new password hash", 
         permissions: "*"
     }]
-},
+}
 ```
 ### Environment
 
 In this example, the configuration is set for the `config.dev`environment. You will need to define similar configurations for each environment you will need.
 
-In the same file, you can also change the `server.host` value to match your bot url.
+In the same file, you can also change the `server.host` value to match your bot url, and the `server.verbose` boolean to log messages in the console (default is `true`, but you may want to disable it in production).
+
+```
+config.dev = {
+    "admin": { ... },
+    "server": { 
+        "host": "https://your.dev.bot/url/",
+        "verbose": true
+    }
+};
+config.prod = {
+    "admin": { ... },
+    "server": { 
+        "host": "https://your.prod/bot/url/",
+        "verbose": false
+    }
+};
+```
 
 
 ## Run the Node-RED Server
