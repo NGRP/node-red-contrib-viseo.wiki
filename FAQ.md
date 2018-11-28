@@ -28,4 +28,4 @@ This mechanism allows the conversation flow to have a uniform behavior and to de
 ### Send-card nodes
 Each server node has in its global memory storage a list of active users (using the concept of conversations). Conversations rely on events (received message, sent message...) in _server_ and _send-card_ nodes.
 
-When a _send-card_ node is reached, the (**user.address**) field is used to send a message to the user.
+When a _send-card_ node is reached, the **user.address** field is used to send a message to the user.
