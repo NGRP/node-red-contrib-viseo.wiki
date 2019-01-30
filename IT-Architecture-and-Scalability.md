@@ -25,7 +25,7 @@ A development environment like [Visual Studio Code](https://code.visualstudio.co
 
 Messages from chatbot client (like Messenger, GoogleHome, Alexa, Website, ...) are sent to Bot Proxy (like MSBotFramework, DialogFlow, Amazon) then redirected to the VISEO Bot Builder. Proxies handle communication with multiple channels.
 
-![Architecture](https://github.com/NGRP/node-red-contrib-viseo/raw/master/doc/architecture.png)
+![Architecture](https://github.com/NGRP/node-red-contrib-viseo/raw/master/doc/architecture_v2.jpg)
 
 A single server with NGinx and Let's Encrypt can handle a chatbot on an HTTPs pipe. Otherwise a Failover can be setup to default on a backup server.
 
