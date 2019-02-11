@@ -82,6 +82,8 @@ mv viseo-bot-template-master bot
 
 At this point, you might want to follow our recommandations and [[ version | Best-Practices#versioning ]] your project.
 
+**Notes:** All framework modules are installed with NPM. Custom private modules should be deployed in the <code>node-red-contrib directory</code>. Update <code>nodesDir</code> property of Node-RED configuration to use absolute path to the node-red-contrib folder as a module repository.
+
 ## Configure the VISEO Bot Maker
 
 In our framework, the file `framework/conf/node-red-config.js` is a copy of Node-RED's `settings.js` to manage custom configuration.
