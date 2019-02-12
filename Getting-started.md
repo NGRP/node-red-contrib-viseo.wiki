@@ -30,25 +30,15 @@ nvm install 8
 npm install -g pm2
 ```
 
-### Install the VISEO Bot Maker
+<img src="https://v1zo.viseo.io/static/dossiers.png" align="right" width="300" />
 
-<img src="https://v1zo.viseo.io/static/dossiers.png" align="right" width="200" />
+### Install the VISEO Bot Maker
 
 The VISEO Bot Maker relies on :
 A [set of Node-RED modules](https://github.com/NGRP/node-red-contrib-viseo) (this repo) already deployed on NPM and used by [a core project](https://github.com/NGRP/node-red-viseo-bot) and [a bot project](https://github.com/NGRP/viseo-bot-template). 
 
-At the end of the installation, you should have the following files:
+At the end of the installation, you should have the following tree structure:
 
-
-
-
-```
-mybot/
--- framework/
----- node_modules/ <== (installed by package.json)
--- bot/            <== (aka your bot)
----- data/         <== (all bot's data)
-```
 
 * **[Framework]** The [VISEO BOT Maker](https://github.com/NGRP/viseo-bot-template) relies on [Node-RED](https://nodered.org/) and supplies a series of modules for bot conversation design.
 
