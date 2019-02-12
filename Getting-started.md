@@ -57,6 +57,9 @@ The **framework** folder will contain :
 
 * ![Alt](https://v1zo.viseo.io/static/folder.png "Folder") `conf` : configuration files for Node-RED and the framework
 * ![Alt](https://v1zo.viseo.io/static/folder.png "Folder") `node_modules` : all the installed nodes (`node-red-viseo-contrib` and packages)
+* ![Alt](https://v1zo.viseo.io/static/file.png "File") `start.sh` or `start.bat` is used to launch any bot when configured
+* ![Alt](https://v1zo.viseo.io/static/file.png "File") `package.json` contains all the targeted nodes
+* ...
 
 ##
 
@@ -73,10 +76,11 @@ mv viseo-bot-template-master bot
 
 
 The **bot** folder will contain all the information specific to your bot : 
-* `conf` : configuration files for Node-RED and the framework ( [[ see below | Getting-started#configuration ]] )
-* `data` : all the data for your bot (conversation flows, local databases...etc)
-* `node-red-contrib` : any additional node-red-contrib module you would want to install in your project
-* `webapp` : content your app needs to serve, including medias
+* ![Alt](https://v1zo.viseo.io/static/folder.png "Folder") `conf` : configuration files for the project
+* ![Alt](https://v1zo.viseo.io/static/folder.png "Folder") `data` : all the data for your bot (conversation flows, local databases, etc.)
+* ![Alt](https://v1zo.viseo.io/static/folder.png "Folder") `node-red-contrib` : any additional node-red-contrib module you would want to install in your project
+* ![Alt](https://v1zo.viseo.io/static/folder.png "Folder") `webapp` : content your app needs to serve, including medias
+* ![Alt](https://v1zo.viseo.io/static/file.png "File") `start.sh` or `start.bat` is used to launch the bot
 
 ##
 
