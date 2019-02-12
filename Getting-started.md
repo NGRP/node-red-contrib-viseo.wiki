@@ -32,7 +32,7 @@ npm install -g pm2
 
 ### Install the VISEO Bot Maker
 
-<img src="https://v1zo.viseo.io/static/dossiers.png" align="right" width="450" />
+<img src="https://v1zo.viseo.io/static/dossiers.png" align="right"/>
 
 The VISEO Bot Maker relies on :
 A [set of Node-RED modules](https://github.com/NGRP/node-red-contrib-viseo) (this repo) already deployed on NPM and used by [a core project](https://github.com/NGRP/node-red-viseo-bot) and [a bot project](https://github.com/NGRP/viseo-bot-template). 
@@ -53,6 +53,13 @@ cd framework
 npm install
 ```
 
+The **framework** folder will contain : 
+
+* ![Alt](https://v1zo.viseo.io/static/folder.png "Folder") `conf` : configuration files for Node-RED and the framework
+* ![Alt](https://v1zo.viseo.io/static/folder.png "Folder") `node_modules` : all the installed nodes (`node-red-viseo-contrib` and packages)
+
+##
+
 * **[Project sample]** We provide a [template](http://bot.viseo.io) to easily get started with a project.
 
 ```bash
@@ -71,14 +78,7 @@ The **bot** folder will contain all the information specific to your bot :
 * `node-red-contrib` : any additional node-red-contrib module you would want to install in your project
 * `webapp` : content your app needs to serve, including medias
 
-
-This template can be installed by using the following command lines
-`````
-cd ~/mybot
-wget https://github.com/NGRP/viseo-bot-template/archive/master.zip
-unzip master.zip
-mv viseo-bot-template-master bot
-`````
+##
 
 At this point, you might want to follow our recommandations and [[ version | Best-Practices#versioning ]] your project.
 
