@@ -1,45 +1,46 @@
+***
+
+* [[Installation| Getting-started#Installation]]
+* [[Configuration| Getting-started#Configuration]]
+* [[Running| Getting-started#Running]]
+
+
+***
+
+
+# Installation
+The framework can be installed on any Unix system or Windows. Note that you will need to expose online webhooks to connect to conversationnal platforms. If you don't have any and want to create a **virtual machine**, please follow the insctructions on [this page](https://github.com/NGRP/node-red-contrib-viseo/wiki/Create-a-virtual-machine). 
+
+## Windows
+
 You can try VISEO Bot Maker on Windows with an [all-in-one zip release](https://github.com/NGRP/node-red-contrib-viseo/releases). Simply unzip the archive then click `start.bat`.The default flow use [SARAH](http://sarah.encausse.net) nodes [running Microsoft Speech Engine locally](https://github.com/NGRP/node-red-contrib-viseo/tree/master/node-red-contrib-sarah). 
 
-But to go further with [Microsoft Bot Framework](https://dev.botframework.com/), Google Home, Alexa or WeChat the machine MUST expose online webhooks.
+## Unix system
+### Requierements
 
-## Create a Virtual Machine
-
-The VISEO Bot Maker has been tested with Ubuntu 14 on [Azure](https://portal.azure.com/), [AWS](https://aws.amazon.com/console/), and [Google](https://console.cloud.google.com/). See [FAQ for Detailed Configuration](https://github.com/NGRP/node-red-contrib-viseo/wiki/FAQ).
-
-1. Create an Account. Cloud Services required a Credit Card but offer free small VM.
-2. Create a Virtual Machine matching requirement
-3. Setup Firewall (open port 80, 443 and 1880)
-4. Connect throught SSH (use Putty on Windows)
-
-
-## Install the Server
-
-First you need to install all unix requirement in order to run NodeJS, PM2, NGinx, ...
-
-### NodeJS
-
-Use [NVM](https://github.com/creationix/nvm) to get a proper NodeJS installation:
-
-```
-wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.32.0/install.sh | bash
+* **[Node.js]** We recommend using [nvm](https://github.com/creationix/nvm) to get a proper Node.js installation, so that node is tied to your user privileges thus preventing any security issues resulting from the use of the root user (or sudo):
+```bash
+wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.34.0/install.sh | bash
 nvm install 8
 ```
-We recommend using NVM so that node is tied to your user privileges thus preventing any security issues resulting from the use of the root user (or sudo). 
 
+* **[PM2]** We also strongly recommend you install [PM2](https://github.com/Unitech/pm2) to manage your Node.js processes. It will restart your processes if they crash.
 
-### PM2
-We also strongly recommend you install [PM2](https://github.com/Unitech/pm2) to manage your NodeJS processes. It will restart your processes if they crash.
-
-```
+```bash
 npm install -g pm2
 ```
 
-## Install the VISEO Bot Maker
+### Install the VISEO Bot Maker
+
+<img src="https://v1zo.viseo.io/static/dossiers.png" align="right" width="200" />
 
 The VISEO Bot Maker relies on :
-A [set of Node-RED modules](https://github.com/NGRP/node-red-contrib-viseo) (this repo) already deployed on NPM and used by [a core project](https://github.com/NGRP/node-red-viseo-bot) and [a bot project](https://github.com/NGRP/viseo-bot-template)
- 
-You should have the following files:
+A [set of Node-RED modules](https://github.com/NGRP/node-red-contrib-viseo) (this repo) already deployed on NPM and used by [a core project](https://github.com/NGRP/node-red-viseo-bot) and [a bot project](https://github.com/NGRP/viseo-bot-template). 
+
+At the end of the installation, you should have the following files:
+
+
+
 
 ```
 mybot/
@@ -49,13 +50,11 @@ mybot/
 ---- data/         <== (all bot's data)
 ```
 
+* **[Framework]** The [VISEO BOT Maker](https://github.com/NGRP/viseo-bot-template) relies on [Node-RED](https://nodered.org/) and supplies a series of modules for bot conversation design.
 
-### The VISEO BOT Project
+```bash
+# install the framework
 
-The [VISEO BOT Maker](https://github.com/NGRP/viseo-bot-template) relies on [Node-RED](https://nodered.org/) and supplies a series of modules for bot conversation design.
-You can install it by typing the following commands: 
-
-```
 mkdir ~/mybot && cd ~/mybot
 wget https://github.com/NGRP/node-red-viseo-bot/archive/master.zip
 unzip master.zip
@@ -64,13 +63,24 @@ cd framework
 npm install
 ```
 
-### Your BOT Project
+* **[Project sample]** We provide a [template](http://bot.viseo.io) to easily get started with a project.
 
-We provide a [template](http://bot.viseo.io) to easily get started with a Chat bot project with our Framework. This folder will contain all the information specific to your bot : 
+```bash
+# install a project
+
+cd ~/mybot
+wget https://github.com/NGRP/viseo-bot-template/archive/master.zip
+unzip master.zip
+mv viseo-bot-template-master bot
+```
+
+
+The **bot** folder will contain all the information specific to your bot : 
 * `conf` : configuration files for Node-RED and the framework ( [[ see below | Getting-started#configuration ]] )
 * `data` : all the data for your bot (conversation flows, local databases...etc)
 * `node-red-contrib` : any additional node-red-contrib module you would want to install in your project
 * `webapp` : content your app needs to serve, including medias
+
 
 This template can be installed by using the following command lines
 `````
@@ -84,7 +94,9 @@ At this point, you might want to follow our recommandations and [[ version | Be
 
 **Notes:** All framework modules are installed with NPM. Custom private modules should be deployed in the <code>node-red-contrib directory</code>. Update <code>nodesDir</code> property of Node-RED configuration to use absolute path to the node-red-contrib folder as a module repository.
 
-## Configure the VISEO Bot Maker
+***
+
+# Configuration
 
 In our framework, the file `framework/conf/node-red-config.js` is a copy of Node-RED's `settings.js` to manage custom configuration.
 We have modified it so that it would accept environmental variables and also so that it would load additional conf information in the `bot/conf/config.js`.
@@ -139,7 +151,7 @@ config.prod = {
 ```
 
 
-## Run the Node-RED Server
+# Running
 
 The template contains 2 scripts using PM2: `start.sh` and `start.bat`. You **MUST** call these script **FROM** bot directory `~/mybot/bot`
 
@@ -184,5 +196,3 @@ A Reverse proxy is required:
 - to serve static files
 
 Go to [[Advanced Settings|Advanced-Usages]] to setup SSL and NGinx
-
-
