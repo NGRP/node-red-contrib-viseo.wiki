@@ -185,10 +185,14 @@ The `framework/conf/node-red-config.js` contains a lot of information, such as:
 
 
 # Running
+## Windows
 
-The template contains 2 scripts using PM2: `start.sh` and `start.bat`. You **MUST** call these script **FROM** bot directory `~/mybot/bot`
+Launch the `start.bat` file from the `~/mybot/bot` directory.
 
-On Unix or Mac:
+## Unix systems
+
+The template contains 2 scripts using PM2: `start.sh` and `start.bat`. You **MUST** call these script **FROM** bot directory `~/mybot/bot`.
+
 ```
 cd ~/mybot/bot
 ../framework/start.sh -p 1880 --env dev --credential-secret MySecret MyFirstBot
