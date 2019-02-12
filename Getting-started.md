@@ -83,7 +83,7 @@ mv viseo-bot-template-master bot
 The **bot** folder will contain all the information specific to your bot : 
 * ![Alt](https://v1zo.viseo.io/static/folder.png "Folder") `conf` : configuration files for the project
 * ![Alt](https://v1zo.viseo.io/static/folder.png "Folder") `data` : all the data for your bot (conversation flows, local databases, etc.)
-* ![Alt](https://v1zo.viseo.io/static/folder.png "Folder") `node-red-contrib` : any additional node-red-contrib module you would want to install in your project
+* ![Alt](https://v1zo.viseo.io/static/folder.png "Folder") `node-red-contrib` : additional modules you would want to install in this project
 * ![Alt](https://v1zo.viseo.io/static/folder.png "Folder") `webapp` : content your app needs to serve, including medias
 * ![Alt](https://v1zo.viseo.io/static/file.png "File") `start.sh` or `start.bat` is used to launch the bot
 
