@@ -100,7 +100,27 @@ At this point, you might want to follow our recommandations and [[ version | Be
 In our framework, the file `framework/conf/node-red-config.js` is a copy of Node-RED's `settings.js` to manage custom configuration.
 We have modified it so that it would accept environmental variables and also so that it would load additional conf information in the `bot/conf/config.js`.
 
-### Set a Passsword
+## The project configuration
+
+The `bot/conf/config.js` contains environment-related configuration information. For each environment label, the object gives:
+- The `admin.users` object, which is an array of users. Each user is an object such as:
+```js
+{
+    username: "demo", 
+    password: "password hash", 
+    permissions: "*"
+}
+```
+- The `server` object, which contains the following fields: 
+```js
+{
+    host: "https://yourHostUrl", 
+    verbose: false, 
+    key: "your key"
+}
+```
+
+### Password hash
 
 Among other things, this file defines the credentials that will grant you access to the bot editing interface. You **MUST** update [the password](http://nodered.org/docs/security) defined in this file.
 
@@ -147,6 +167,20 @@ config.prod = {
         "verbose": false
     }
 };
+```
+
+## The framework configuration
+
+
+The `framework/conf/node-red-config.js` contains a lot of information, such as:
+
+```js
+{
+    uiPort: // the webserver TCP port 
+    functionGlobalContext : { ... } // the available packages in the flow (context)
+    httpAdminRoot: // the default path to access the Node-RED UI
+    ...
+}
 ```
 
 
