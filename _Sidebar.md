@@ -1,6 +1,5 @@
 ## [[Overview | Home ]]
 ## [[Getting Started  | Getting-started]]
--  [[Virtual Machine | Getting-started#create-a-virtual-machine]]
 -  [[Installation    | Getting-started#install-the-server]]
 -  [[Configuration   | Getting-started#configure-the-viseo-bot-maker]]
 -  [[Running         | Getting-started#run-the-node-red-server]]
