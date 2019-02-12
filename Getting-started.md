@@ -30,7 +30,7 @@ nvm install 8
 npm install -g pm2
 ```
 
-<img src="https://v1zo.viseo.io/static/dossiers.png" align="right" width="300" />
+<img src="https://v1zo.viseo.io/static/dossiers.png" align="right" width="250" />
 
 ### Install the VISEO Bot Maker
 
