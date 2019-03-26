@@ -4,7 +4,7 @@
 ***
 
 
-#Installation
+# Installation
 The framework can be installed on any Unix system or Windows. Note that you will need to expose online webhooks to connect to conversational platforms. If you don't have any and want to create a virtual machine, please follow the instructions on [this page](https://github.com/NGRP/node-red-contrib-viseo/wiki/Create-a-virtual-machine).
 
 ## Windows
