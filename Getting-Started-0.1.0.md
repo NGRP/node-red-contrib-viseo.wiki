@@ -53,6 +53,31 @@ The **framework** folder will contain :
 * [[images/file.png|File]] `start.sh` or `start.bat` is used to launch any bot when configured
 * [[images/file.png|File]] `package.json` contains all the targeted nodes
 * ...
+
+
+***
+
+# Creating a project
+
+## If migrating from an older version of the VISEO Bot Maker
+In your current bot project, edit the [[images/file.png|file]]```data/package.json``` file and add the following lines
+```
+{
+    ...
+    "node-red": {
+        "settings": {
+            "flowFile": "data/flows.json",
+            "credentialsFile": "data/flows_cred_<env>.json"
+        }
+    }
+}
+``` 
+These lines will ensure that Node-RED will be able to find your flow files and credentials.
+
+## If installing from scratch
+
+
+
 ***
 
 # Configuration
@@ -92,7 +117,7 @@ node -e "console.log(require('bcryptjs').hashSync(process.argv[1], 8));" your-pa
 Copy the resulting hash.
 Then edit your `config.js` file:
 ```
-cd ~/mybot/bot/conf/
+cd ~/bots/projects/bot/conf/
 vim config.js
 ```
 Search for the following lines, change the username and paste the password:
@@ -128,25 +153,4 @@ config.prod = {
     }
 };
 ```
-
-***
-
-# Creating a project
-
-## If migrating from an older version of the VISEO Bot Maker
-In your current bot project, edit the [[images/file.png|file]]```data/package.json``` file and add the following lines
-```
-{
-    ...
-    "node-red": {
-        "settings": {
-            "flowFile": "data/flows.json",
-            "credentialsFile": "data/flows_cred_<env>.json"
-        }
-    }
-}
-``` 
-These lines will ensure that Node-RED will be able to find your flow files and credentials.
-
-## If installing from scratch
 
