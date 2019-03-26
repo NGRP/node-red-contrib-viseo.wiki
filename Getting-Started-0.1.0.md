@@ -26,7 +26,7 @@ npm install -g pm2
 ```
 
 ### Install the VISEO Bot Maker
-<img src="https://v1zo.viseo.io/static/dossiers.png" align="right"/>
+[[images/folder_view.png | folder view]]
 
 The VISEO Bot Maker relies on :
 A [set of Node-RED modules](https://github.com/NGRP/node-red-contrib-viseo) (this repo) already deployed on NPM and used by [a core project](https://github.com/NGRP/node-red-viseo-bot) and [a bot project](https://github.com/NGRP/viseo-bot-template). 
