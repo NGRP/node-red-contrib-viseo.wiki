@@ -1,6 +1,8 @@
 ***
 * [[Installation| Getting-started-0.1.0#Installation]]
 * [[Creating a project| Getting-started-0.1.0#Creating-a-project]]
+* [[Configuration| Getting-started-0.1.0#Configuration]]
+* [[Starting the service| Getting-started-0.1.0#Starting-the-service]]
 ***
 
 
@@ -82,21 +84,56 @@ In your current bot project, edit the [[images/file.png|file]]```data/package.js
 ``` 
 These lines will ensure that Node-RED will be able to find your flow files and credentials.
 
+Then you can follow the [[Clone from repository|Getting-Started-0.1.0#Clone-from-existing-repository]] steps
+
+
 ## If installing from scratch
 
+### Create whole new project
 
+Go on ```http://localhost:1880``` and use ```demo```/```loremipsum``` as login information.<br/>
+The UI prompts you to create your project
+
+Follow the creation process and fill the information below:
+* ```GIT username```
+* ```GIT email address```
+* ```Project name```
+* ```Project description``` (optional)
+* Leave ```Flow file``` "as is"
+* Enable encryption (recommended) : ```yes```
+* ```Custom key```
+
+### Clone from existing repository
+
+Go on ```http://localhost:1880``` and use ```demo```/```loremipsum``` as login information.<br/>
+The UI prompts you to create your project
+
+Follow the creation process and fill the information below:
+* ```GIT username```
+* ```GIT email address```
+* ```GIT repo url```: the project name will be filled automatically
+* ```credentials encryption key```
+
+## Resulting folder structure
+
+Your projects appear in your ```~/bots/projects``` folder.
 
 ***
 
 # Configuration
 
 In our framework, the file `framework/conf/node-red-config.js` is a copy of Node-RED's `settings.js` to manage custom configuration.
-We have modified it so that it would accept environmental variables and also so that it would load additional conf information in the `projects/bot/conf/config.js`.
+
+We have modified it so that it would accept environmental variables and also so that it would load additional conf information in each project's [[images/file.png|File]]`conf/config.js` file.
 
 ## The project configuration
 
-The `projects/bot/conf/config.js` contains environment-related configuration information. For each environment label, the object gives:
-- The `admin.users` object, which is an array of users. Each user is an object such as:
+Each project has a [[images/file.png|File]]`conf/config.js` file which contains environment-related configuration information. 
+
+### Content
+#### Authorized Users
+Among other things, this file defines the credentials that will grant you access to the bot editing interface.
+The `admin.users` array contains for each user object:
 ```js
 {
     username: "demo", 
@@ -104,18 +141,18 @@ The `projects/bot/conf/config.js` contains environment-related configuration inf
     permissions: "*"
 }
 ```
-- The `server` object, which contains the following fields: 
+#### Server configuration
+The `server` object contains the following fields: 
 ```js
 {
     host: "https://yourHostUrl", 
-    verbose: false, 
-    key: "your key"
+    verbose: false
 }
 ```
 
-### Password hash
+### Hash you passwords
 
-Among other things, this file defines the credentials that will grant you access to the bot editing interface. You **MUST** update [the password](http://nodered.org/docs/security) defined in this file.
+You **MUST** update [the password](http://nodered.org/docs/security) defined in [[images/file.png|File]]`conf/config.js`.
 
 First create a new password with the command lines:
 ```
@@ -125,7 +162,7 @@ node -e "console.log(require('bcryptjs').hashSync(process.argv[1], 8));" your-pa
 Copy the resulting hash.
 Then edit your `config.js` file:
 ```
-cd ~/bots/projects/bot/conf/
+cd ~/bots/projects/mybot/conf/
 vim config.js
 ```
 Search for the following lines, change the username and paste the password:
@@ -139,9 +176,9 @@ Search for the following lines, change the username and paste the password:
     }]
 }
 ```
-### Environment
+### Define each of your environments
 
-In this example, the configuration is set for the `config.dev`environment. You will need to define similar configurations for each environment you will need.
+In the empty provided project, the configuration is set for the `config.dev`environment. You will need to define similar configurations for each environment you will need.
 
 In the same file, you can also change the `server.host` value to match your bot url, and the `server.verbose` boolean to log messages in the console (default is `true`, but you may want to disable it in production).
 
@@ -161,4 +198,9 @@ config.prod = {
     }
 };
 ```
+
+# Start the service
+## Windows
+
+## Unix system
 
