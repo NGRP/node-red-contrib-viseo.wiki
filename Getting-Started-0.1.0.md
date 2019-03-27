@@ -64,7 +64,9 @@ Go to your main directory and start the service.
 cd ~/bots
 ./framework/start.sh --env dev node-red
 ```
+You will get the output:
 
+[[images/pm2-list.png|| process list]]
 ***
 
 # Creating a project
@@ -89,10 +91,12 @@ Then you can follow the [[Clone from repository|Getting-Started-0.1.0#Clone-from
 
 ## If installing from scratch
 
-### Create whole new project
-
 Go on ```http://localhost:1880``` and use ```demo```/```loremipsum``` as login information.<br/>
 The UI prompts you to create your project
+
+[[images/Node-RED-UI-noproject.png|No project]]
+
+### Create whole new project
 
 Follow the creation process and fill the information below:
 * ```GIT username```
@@ -108,7 +112,7 @@ Follow the creation process and fill the information below:
 Go on ```http://localhost:1880``` and use ```demo```/```loremipsum``` as login information.<br/>
 The UI prompts you to create your project
 
-Follow the creation process and fill the information below:
+Follow the clone repository process and fill the information below:
 * ```GIT username```
 * ```GIT email address```
 * ```GIT repo url```: the project name will be filled automatically
@@ -116,7 +120,8 @@ Follow the creation process and fill the information below:
 
 ## Resulting folder structure
 
-Your projects appear in your ```~/bots/projects``` folder.
+Your projects appear in your ```~/bots/projects``` folder.<br/>
+[[images/folder_view_projects.png|view projects]]
 
 ***
 
@@ -150,7 +155,7 @@ The `server` object contains the following fields:
 }
 ```
 
-### Hash you passwords
+### Hash your passwords
 
 You **MUST** update [the password](http://nodered.org/docs/security) defined in [[images/file.png|File]]`conf/config.js`.
 
