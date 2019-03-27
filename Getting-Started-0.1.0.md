@@ -54,13 +54,21 @@ The **framework** folder will contain :
 * [[images/file.png|File]] `package.json` contains all the targeted nodes
 * ...
 
+### Start the framework for the first time
+
+You can run the framework without launching a bot, just to access the Node-RED UI.<br/>
+Go to your main directory and start the service.
+```bash
+cd ~/bots
+./framework/start.sh --env dev node-red
+```
 
 ***
 
 # Creating a project
 
 ## If migrating from an older version of the VISEO Bot Maker
-In your current bot project, edit the [[images/file.png|file]]```data/package.json``` file and add the following lines
+In your current bot project, edit the [[images/file.png|file]]```data/package.json``` file and add the following lines:
 ```
 {
     ...
