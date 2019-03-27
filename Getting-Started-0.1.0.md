@@ -56,7 +56,18 @@ The **framework** folder will contain :
 * [[images/file.png|File]] `package.json` contains all the targeted nodes
 * ...
 
-### Start the framework for the first time
+***
+
+# Creating a project
+
+Your projects are located in your ```~/bots/projects``` folder.<br/>
+[[images/folder_view_projects.png|view projects]]
+
+There are two possible ways to install your project : either with the [[web interface|Getting-Started-0.1.0#From-the-UI ]], or directly by [[git|Getting-Started-0.1.0#Using-Git-manually ]].
+
+## From the UI 
+
+Start the framework for the first time.
 
 You can run the framework without launching a bot, just to access the Node-RED UI.<br/>
 Go to your main directory and start the service.
@@ -67,29 +78,6 @@ cd ~/bots
 You will get the output:
 
 [[images/pm2-list.png|| process list]]
-***
-
-# Creating a project
-
-## If migrating from an older version of the VISEO Bot Maker
-In your current bot project, edit the [[images/file.png|file]]```data/package.json``` file and add the following lines:
-```
-{
-    ...
-    "node-red": {
-        "settings": {
-            "flowFile": "data/flows.json",
-            "credentialsFile": "data/flows_cred_<env>.json"
-        }
-    }
-}
-``` 
-These lines will ensure that Node-RED will be able to find your flow files and credentials.
-
-Then you can follow the [[Clone from repository|Getting-Started-0.1.0#Clone-from-existing-repository]] steps
-
-
-## If installing from scratch
 
 Go on ```http://localhost:1880``` and use ```demo```/```loremipsum``` as login information.<br/>
 The UI prompts you to create your project
@@ -118,10 +106,36 @@ Follow the clone repository process and fill the information below:
 * ```GIT repo url```: the project name will be filled automatically
 * ```credentials encryption key```
 
-## Resulting folder structure
+## Using Git manually
+This option is only possible for a project versioned with git.
 
-Your projects appear in your ```~/bots/projects``` folder.<br/>
-[[images/folder_view_projects.png|view projects]]
+You just need to put your source code in the [[images/folder.png|Folder]]projects folder.
+
+So go to this folder and clone your project
+```bash
+cd ~/bots/projects
+git clone ssh://gitsshurl
+```
+
+If your project uses a credential secret key, you then need to give it as a parameter when starting your service.
+
+## If migrating from an older version of the VISEO Bot Maker
+In your current bot project, edit the [[images/file.png|file]]```data/package.json``` file and add the following lines:
+```
+{
+    ...
+    "node-red": {
+        "settings": {
+            "flowFile": "data/flows.json",
+            "credentialsFile": "data/flows_cred_<env>.json"
+        }
+    }
+}
+``` 
+These lines will ensure that Node-RED will be able to find your flow files and credentials.
+
+Then you can follow the [[Clone from repository|Getting-Started-0.1.0#Clone-from-existing-repository]] steps
+
 
 ***
 
