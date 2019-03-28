@@ -117,7 +117,20 @@ cd ~/bots/projects
 git clone ssh://gitsshurl
 ```
 
-If your project uses a credential secret key, you then need to give it as a parameter when starting your service.
+If your project uses a credential secret key, you then need to specify it in the [[images/file.png|File]]~/bots/.config.json file. Search for the following lines:
+```js
+{
+   "projects": {
+      "projects": {
+         "mybot": {
+            "credentialSecret": "[your secret here]"
+         }
+      }
+   }
+// ... other node-red specific information
+ }
+```
+Please note that the key "mybot" should be the same as your bot folder name.
 
 ## If migrating from an older version of the VISEO Bot Maker
 In your current bot project, edit the [[images/file.png|file]]```data/package.json``` file and add the following lines:
