@@ -237,3 +237,17 @@ cd ~/bots
 You will get the output:
 
 [[images/pm2-list.png|| process list]]
+
+The complete command line is:
+```bash
+bash start.sh [ -p port ] [ --url http://url ] [ --docker ] --bot [ botfoldername ] --env [ dev|quali|prod ] [ --log-path pathtologs ] [ --credential-secret passphrase ] [--node-red-route aRoute ] app
+```
+The expected arguments are:
+* port: the local port on which the service will run, default ```1880```
+* url: the server url to access your service, default in [[bot/conf/config.js|Getting-Started-0.1.0#Server configuration]]
+* docker: if the process is running inside a docker container, default ```false```
+* bot: the name of your bot folder
+* env: your environment, will be used to select your credentials file
+* log path: location of pm2 logs
+* node red route: the route on which the UI will be available, default ```/```
+* credential secret: your secret for credential encryption (used when the Node-RED projects feature is disabled)
