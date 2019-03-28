@@ -71,20 +71,11 @@ There are two possible ways to install your project : either with the [[web inte
 
 ## From the UI 
 
-Start the framework for the first time.
+You need to [[start your service|Getting-Started-0.1.0#Start-the-service]] to access the UI.
 
-You can run the framework without launching a bot, just to access the Node-RED UI.<br/>
-Go to your main directory and start the service.
-```bash
-cd ~/bots
-./framework/start.sh --env dev node-red
-```
-You will get the output:
+Go on ```http://localhost:1880``` and use ```demo```/```loremipsum``` as login information.
 
-[[images/pm2-list.png|| process list]]
-
-Go on ```http://localhost:1880``` and use ```demo```/```loremipsum``` as login information.<br/>
-The UI prompts you to create your project
+Because you haven't created your project yet, the UI prompts you to do so.
 
 [[images/Node-RED-UI-noproject.png|No project]]
 
@@ -236,7 +227,13 @@ config.prod = {
 ```
 
 # Start the service
-## Windows
 
-## Unix system
+In your root folder, launch the process:
+```bash
+cd ~/bots
+./framework/start.sh --bot mybot --env dev MyBotApp
+```
 
+You will get the output:
+
+[[images/pm2-list.png|| process list]]
