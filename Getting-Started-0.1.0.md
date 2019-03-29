@@ -45,10 +45,9 @@ At the end of the installation, you should have your folders organized according
 # install the framework
 
 mkdir ~/bots && cd ~/bots
-wget https://github.com/NGRP/node-red-viseo-bot/archive/v0.1.0.zip
-unzip v0.1.0.zip
-mv node-red-viseo-bot-v0.1.0 framework
+git clone git@github.com:NGRP/node-red-viseo-bot.git framework
 cd framework
+git checkout v0.1.0
 npm install
 ```
 
