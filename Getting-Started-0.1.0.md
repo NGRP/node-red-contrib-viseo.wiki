@@ -182,6 +182,7 @@ You **MUST** update [the password](http://nodered.org/docs/security) defined in 
 
 First create a new password with the command lines:
 ```
+cd ~/bots/framework
 npm install bcryptjs
 node -e "console.log(require('bcryptjs').hashSync(process.argv[1], 8));" your-password-here
 ```
