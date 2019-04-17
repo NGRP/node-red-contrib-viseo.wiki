@@ -240,7 +240,7 @@ You will get the output:
 
 The complete command line is:
 ```bash
-bash start.sh [ -p port ] [ --url http://url ] [ --docker ] --bot [ botfoldername ] --env [ dev|quali|prod ] [ --log-path pathtologs ] [ --credential-secret passphrase ] [--node-red-route aRoute ] app
+bash start.sh [ -p port ] [ --url http://url ] [ --docker ] --bot [ botfoldername ] --env [ dev|quali|prod ] [ --log-path pathtologs ] [ --credential-secret passphrase ] [ --no-credential-split ] [--node-red-route aRoute ] app
 ```
 The expected arguments are:
 * port: the local port on which the service will run, default ```1880```
@@ -251,3 +251,4 @@ The expected arguments are:
 * log path: location of pm2 logs
 * node red route: the route on which the UI will be available, default ```/```
 * credential secret: your secret for credential encryption (used when the Node-RED projects feature is disabled)
+* no credential split : prevent the separation of credential files according to NODE_ENV
