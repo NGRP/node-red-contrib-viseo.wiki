@@ -172,7 +172,8 @@ The `server` object contains the following fields:
 ```js
 {
     host: "https://yourHostUrl", 
-    verbose: false
+    verbose: false,
+    key: "VISEObotMakerKey"
 }
 ```
 
@@ -203,6 +204,31 @@ Search for the following lines, change the username and paste the password:
     }]
 }
 ```
+### Get a VISEO Bot Maker Key
+
+Using the framework requires a valid key, which you can get for free [here](https://key.bot.viseo.io/). The aim for us is to be able to know which versions of the framework are installed, and which packages are most used in order to better prioritize our maintenance efforts.
+
+The usage of this key is not mandatory, you can run the service without having it but we would appreciate that you use it to help us improve our project.
+
+The key is actually used by our most relevant nodes only (servers/connectors, messages, NLP, computer vision, etc.).
+Data is collected when the `input` event is triggered. Each day, the following object is sent to our servers:
+
+```javascript
+{
+   "info": {
+       "start": /* timestamp: first collected data */,
+       "end":   /* timestamp: last collected data */,
+       "key":   /* VISEO Bot KEY */
+   },
+   "data": [{
+       "type":  /* node type */,
+       "start": /* timestamp: first collected data for this node type */,
+       "end":   /* timestamp: last collected data for this node type */,
+       "nodes": /* number of nodes for this type */,
+       "calls": /* number of calls */
+   }, ...]
+}
+```
 ### Define each of your environments
 
 In the empty provided project, the configuration is set for the `config.dev`environment. You will need to define similar configurations for each environment you will need.
@@ -214,14 +240,16 @@ config.dev = {
     "admin": { ... },
     "server": { 
         "host": "https://your.dev.bot/url/",
-        "verbose": true
+        "verbose": true,
+        "key": "devKey"
     }
 };
 config.prod = {
     "admin": { ... },
     "server": { 
         "host": "https://your.prod/bot/url/",
-        "verbose": false
+        "verbose": false,
+        "key": "prodKey"
     }
 };
 ```
