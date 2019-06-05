@@ -5,16 +5,14 @@
 * [[Starting the service| Getting-started-0.1.0#Starting-the-service]]
 ***
 
-
 # Installation
 The framework can be installed on any Unix system or Windows. Note that you will need to expose online webhooks to connect to conversational platforms. If you don't have any and want to create a virtual machine, please follow the instructions on [this page](https://github.com/NGRP/node-red-contrib-viseo/wiki/Create-a-virtual-machine).
-
 
 ## Docker
 We provide images to install the VISEO Bot Maker with [[Docker|Installation-Docker]].
 
 ## Windows
-To install the VISEO Bot Maker on Windows, please refer to the installation with [[Docker|Installation-Docker]]. 
+To install the VISEO Bot Maker on Windows, please refer to the [[installation on Windows page|Getting-Started-on-Windows-0.1.0]] or with [[Docker|Installation-Docker]].
 
 ## Unix system
 ### Requirements
