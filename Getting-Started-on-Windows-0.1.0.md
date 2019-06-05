@@ -36,23 +36,14 @@ The VISEO Bot Maker relies on a [set of Node-RED modules](https://github.com/NGR
 2. Add a `bin` folder inside.
 3. Unzip and rename the programs you've downloaded (`nodejs`, `git` and `wget`) in the `bin` folder.
 4. Download the [core project](https://github.com/NGRP/node-red-viseo-bot). Unzip it in `VBM`, and rename it `framework`.
-5. Create a `projects` folder in `VBM`.
-6. Download the [bot project](https://github.com/NGRP/viseo-bot-template).  Unzip it in the `projects` folder, and rename it `bot-example`.
-
-At the end of the 4th step, you should have your folders organized according to opposite tree structure.
-
-
-<br/><br/>
+5. In the `framework` folder, open a terminal (`shift` + `right click`, "Open a PowerShell window here"), and run:
 
 ```bash
-# install the framework
-
-mkdir ~/bots && cd ~/bots
-git clone https://github.com/NGRP/node-red-viseo-bot.git framework
-cd framework
 git checkout v0.1.0
 npm install
 ```
+
+At the end of the 5th step, you should have your folders organized according to opposite tree structure.
 
 The **framework** folder will contain : 
 
@@ -65,6 +56,9 @@ The **framework** folder will contain :
 ***
 
 # Creating a project
+
+6. Create a `projects` folder in `VBM`.
+7. Download the [bot project](https://github.com/NGRP/viseo-bot-template).  Unzip it in the `projects` folder, and rename it `bot-example`.
 
 Your projects are located in your ```~/bots/projects``` folder.<br/>
 [[images/folder_view_projects.png|view projects]]
