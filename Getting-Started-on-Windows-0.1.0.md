@@ -1,8 +1,8 @@
 ***
-* [[Installation| Getting-started-0.1.0#Installation]]
-* [[Creating a project| Getting-started-0.1.0#Creating-a-project]]
-* [[Configuration| Getting-started-0.1.0#Configuration]]
-* [[Starting the service| Getting-started-0.1.0#Starting-the-service]]
+* [[Installation| Getting-started-on-Windows-0.1.0#Installation]]
+* [[Creating a project| Getting-started-on-Windows-0.1.0#Creating-a-project]]
+* [[Configuration| Getting-started-on-Windows-0.1.0#Configuration]]
+* [[Starting the service| Getting-started-on-Windows-0.1.0#Starting-the-service]]
 ***
 
 # Installation
@@ -35,15 +35,14 @@ The VISEO Bot Maker relies on a [set of Node-RED modules](https://github.com/NGR
 1. Start creating a folder for the Framework named `VBM`
 2. Add a `bin` folder inside.
 3. Unzip and rename the programs you've downloaded (`nodejs`, `git` and `wget`) in the `bin` folder.
-4. Download the [core project](https://github.com/NGRP/node-red-viseo-bot). Unzip it in `VBM`, and rename it `framework`.
-5. In the `framework` folder, open a terminal (`shift` + `right click`, "Open a PowerShell window here"), and run:
+4. Create a `projects` folder in `VBM`.
+5. Download the [core project](https://github.com/NGRP/node-red-viseo-bot). Unzip it in `VBM`, and rename it `framework`.
+6. In the `framework` folder, open a terminal (`shift` + `right click`, "Open a PowerShell window here"), and run:
 
 ```bash
 git checkout v0.1.0
 npm install
 ```
-
-At the end of the 5th step, you should have your folders organized according to opposite tree structure.
 
 The **framework** folder will contain : 
 
@@ -53,17 +52,16 @@ The **framework** folder will contain :
 * [[images/file.png|File]] `package.json` contains all the targeted nodes
 * ...
 
+At the end of the 6th step, you should have your folders organized according to above tree structure.
+
 ***
 
 # Creating a project
 
-6. Create a `projects` folder in `VBM`.
-7. Download the [bot project](https://github.com/NGRP/viseo-bot-template).  Unzip it in the `projects` folder, and rename it `bot-example`.
+Your projects are located in your `VBM/projects` folder. There are two possible ways to install your project: 
+- either with the [[web interface|Getting-Started-on-Windows-0.1.0#From-the-UI ]], 
+- or directly by [[git|Getting-Started-on-Windows-0.1.0#Using-Git-manually ]].
 
-Your projects are located in your ```~/bots/projects``` folder.<br/>
-[[images/folder_view_projects.png|view projects]]
-
-There are two possible ways to install your project : either with the [[web interface|Getting-Started-0.1.0#From-the-UI ]], or directly by [[git|Getting-Started-0.1.0#Using-Git-manually ]].
 
 ## From the UI 
 
@@ -87,6 +85,9 @@ Follow the creation process and fill the information below:
 * ```Custom key```
 
 ### Clone from existing repository
+
+7. Download the [bot project](https://github.com/NGRP/viseo-bot-template).  Unzip it in the `projects` folder, and rename it `bot-example`.
+
 
 Go on ```http://localhost:1880``` and use ```demo```/```loremipsum``` as login information.<br/>
 The UI prompts you to create your project
