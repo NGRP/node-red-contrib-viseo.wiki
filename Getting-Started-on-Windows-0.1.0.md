@@ -87,7 +87,7 @@ Follow the creation process and fill the information below:
 ### Clone from existing repository
 
 Go on ```http://localhost:1880``` and use ```demo```/```loremipsum``` as login information.<br/>
-The UI prompts you to create your project
+The UI prompts you to create your project.
 
 Follow the clone repository process and fill the information below:
 * ```GIT username```
@@ -97,10 +97,8 @@ Follow the clone repository process and fill the information below:
 
 
 ## Solution B: Using Git manually
-This option is only possible for a project versioned with git.
-
-You just need to put your source code in the [[images/folder.png|Folder]]projects folder.
-In `VBM/projects`, clone your project and run:
+This option is only possible for a project versioned with git. You just need to put your source code in the projects folder.
+In [[images/folder.png|Folder]]`VBM/projects`, clone your project and run:
 
 ```bash
 git clone ssh://gitsshurl
@@ -177,20 +175,16 @@ The `server` object contains the following fields:
 ### Hash your passwords
 
 You **MUST** update [the password](http://nodered.org/docs/security) defined in [[images/file.png|File]]`conf/config.js`.
+First, in `VBM/framework`, create a new password with the command lines:
 
-First create a new password with the command lines:
 ```
-cd ~/bots/framework
 npm install bcryptjs
 node -e "console.log(require('bcryptjs').hashSync(process.argv[1], 8));" your-password-here
 ```
+
 Copy the resulting hash.
-Then edit your `config.js` file:
-```
-cd ~/bots/projects/mybot/conf/
-vim config.js
-```
-Search for the following lines, change the username and paste the password:
+Then, edit the `VIM/bots/projects/mybot/conf/config.js`. Search for the following lines, change the username and paste the password:
+
 ```
 
 "admin": {
@@ -201,6 +195,7 @@ Search for the following lines, change the username and paste the password:
     }]
 }
 ```
+
 ### Get a VISEO Bot Maker Key
 
 Using the framework requires a valid key, which you can get for free [here](https://key.bot.viseo.io/). The aim for us is to be able to know which versions of the framework are installed, and which packages are most used in order to better prioritize our maintenance efforts.
@@ -228,7 +223,7 @@ Data is collected when the `input` event is triggered. Each day, the following o
 ```
 ### Define each of your environments
 
-In the empty provided project, the configuration is set for the `config.dev`environment. You will need to define similar configurations for each environment you will need.
+In the empty provided project, the configuration is set for the `config.dev` environment. You will need to define similar configurations for each environment you will need.
 
 In the same file, you can also change the `server.host` value to match your bot url, and the `server.verbose` boolean to log messages in the console (default is `true`, but you may want to disable it in production).
 
@@ -253,27 +248,22 @@ config.prod = {
 
 # Start the service
 
-In your root folder, launch the process:
+In the `VBM` folder, open a terminal and run:
+
 ```bash
-cd ~/bots
-./framework/start.sh --bot mybot --env dev MyBotApp
+./framework/start.bat -bot mybot -env dev MyBotApp
 ```
-
-You will get the output:
-
-[[images/pm2-list.png|| process list]]
 
 The complete command line is:
 ```bash
-bash start.sh [ -p port ] [ --url http://url ] [ --docker ] --bot [ botfoldername ] --env [ dev|quali|prod ] [ --log-path pathtologs ] [ --credential-secret passphrase ] [ --no-credential-split ] [--node-red-route aRoute ] app
+./start.bat [ -port port ] [ -host http://host.url ] [ -bot botfoldername ] [ -env dev|quali|prod ] [ -log pathtologs ] [ -cred passphrase ] [ -ui nodereduiroute]
 ```
+
 The expected arguments are:
-* port: the local port on which the service will run, default ```1880```
-* url: the server url to access your service, default in [[bot/conf/config.js|Getting-Started-0.1.0#Server configuration]]
-* docker: if the process is running inside a docker container, default ```false```
-* bot: the name of your bot folder
-* env: your environment, will be used to select your credentials file
-* log path: location of pm2 logs
-* node red route: the route on which the UI will be available, default ```/```
-* credential secret: your secret for credential encryption (used when the Node-RED projects feature is disabled)
-* no credential split : prevent the separation of credential files according to NODE_ENV
+* **port**: the local port on which the service will run, default ```1880```
+* **host**: the server url to access your service, default in [[bot/conf/config.js|Getting-Started-on-Windows-0.1.0#Server configuration]]
+* **bot**: the name of your bot folder
+* **env**: your environment, will be used to select your credentials file
+* **log path**: location of pm2 logs
+* **node red route**: the route on which the UI will be available, default ```/```
+* **credential secret**: your secret for credential encryption (used when the Node-RED projects feature is disabled)
