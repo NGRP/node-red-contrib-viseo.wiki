@@ -30,12 +30,11 @@ If you plan to create a chatbot with Microsoft BotBuilder, we recommend to insta
 
 The VISEO Bot Maker relies on a [set of Node-RED modules](https://github.com/NGRP/node-red-contrib-viseo) (this repo) already deployed on NPM and used by [a core project](https://github.com/NGRP/node-red-viseo-bot) and [a bot project](https://github.com/NGRP/viseo-bot-template). 
 
+<img src="https://raw.githubusercontent.com/NGRP/node-red-contrib-viseo/migration-0.19/doc/installation-windows-0.gif?raw=true" alt="VISEO Bot Maker installation" align="right">
+
 1. Start creating a folder for the Framework named `VBM`
 2. Add a `bin` folder inside.
 3. Unzip and rename the programs you've downloaded (`nodejs`, `git` and `wget`) in the `bin` folder.
-
-<img src="https://raw.githubusercontent.com/NGRP/node-red-contrib-viseo/migration-0.19/doc/installation-windows-0.gif?raw=true" alt="VISEO Bot Maker installation" align="right">
-
 4. Download the [core project](https://github.com/NGRP/node-red-viseo-bot). Unzip it in `VBM`, and rename it `framework`.
 5. Create a `projects` folder in `VBM`.
 6. Download the [bot project](https://github.com/NGRP/viseo-bot-template).  Unzip it in the `projects` folder, and rename it `bot-example`.
