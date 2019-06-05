@@ -15,7 +15,7 @@ The framework can be installed on Windows, but it has been designed for Unix Sys
 Make sure you have [7-zip](https://www.7-zip.org/) or equivalent installed.
 We recommend downloading the Windows Binary (.zip) of these programs:
 
-* **[node.js]** Download [from here](https://nodejs.org/en/download/).
+* **[nodejs]** Download [from here](https://nodejs.org/en/download/).
 
 * **[git]** Download [from here](https://git-scm.com/download/win).
 
@@ -59,13 +59,13 @@ At the end of the 6th step, you should have your folders organized according to 
 # Creating a project
 
 Your projects are located in your `VBM/projects` folder. There are two possible ways to install your project: 
-- either with the [[web interface|Getting-Started-on-Windows-0.1.0#From-the-UI ]], 
-- or directly by [[git|Getting-Started-on-Windows-0.1.0#Using-Git-manually ]].
+- either with the [[web interface|Getting-Started-on-Windows-0.1.0#Solution-A-From-the-UI ]], 
+- or directly by [[git|Getting-Started-on-Windows-0.1.0#Solution-B-using-git-manually ]].
 
 
-## From the UI 
+## Solution A: From the UI 
 
-You need to [[start your service|Getting-Started-0.1.0#Start-the-service]] to access the UI.
+You need to [[start your service|Getting-Started-on-Windows-0.1.0#Start-the-service]] to access the UI.
 
 Go on ```http://localhost:1880``` and use ```demo```/```loremipsum``` as login information.
 
@@ -86,9 +86,6 @@ Follow the creation process and fill the information below:
 
 ### Clone from existing repository
 
-7. Download the [bot project](https://github.com/NGRP/viseo-bot-template).  Unzip it in the `projects` folder, and rename it `bot-example`.
-
-
 Go on ```http://localhost:1880``` and use ```demo```/```loremipsum``` as login information.<br/>
 The UI prompts you to create your project
 
@@ -98,18 +95,19 @@ Follow the clone repository process and fill the information below:
 * ```GIT repo url```: the project name will be filled automatically
 * ```credentials encryption key```
 
-## Using Git manually
+
+## Solution B: Using Git manually
 This option is only possible for a project versioned with git.
 
 You just need to put your source code in the [[images/folder.png|Folder]]projects folder.
+In `VBM/projects`, clone your project and run:
 
-So go to this folder and clone your project
 ```bash
-cd ~/bots/projects
 git clone ssh://gitsshurl
 ```
 
-If your project uses a credential secret key, you then need to specify it in the [[images/file.png|File]]~/bots/.config.json file. Search for the following lines:
+If your project uses a credential secret key, you then need to specify it in the [[images/file.png|File]]`VBM/.config.json file`. Search for the following lines:
+
 ```js
 {
    "projects": {
@@ -122,9 +120,11 @@ If your project uses a credential secret key, you then need to specify it in the
 // ... other node-red specific information
  }
 ```
+
 Please note that the key "mybot" should be the same as your bot folder name.
 
 ## If migrating from an older version of the VISEO Bot Maker
+
 In your current bot project, edit the [[images/file.png|file]]```data/package.json``` file and add the following lines:
 ```
 {
@@ -138,8 +138,7 @@ In your current bot project, edit the [[images/file.png|file]]```data/package.js
 }
 ``` 
 These lines will ensure that Node-RED will be able to find your flow files and credentials.
-
-Then you can follow the [[Clone from repository|Getting-Started-0.1.0#Clone-from-existing-repository]] steps
+Then you can follow the [[Clone from repository|Getting-Started-on-Windows-0.1.0#Clone-from-existing-repository]] steps.
 
 
 ***
