@@ -40,7 +40,6 @@ The VISEO Bot Maker relies on a [set of Node-RED modules](https://github.com/NGR
 6. In the `framework` folder, open a terminal (`shift` + `right click`, "Open a PowerShell window here"), and run:
 
 ```bash
-git checkout v0.1.0
 npm install
 ```
 
