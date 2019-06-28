@@ -1,20 +1,10 @@
 ***
 
-* [[node-red-contrib-viseo-amazon|Changelogs#node-red-contrib-viseo-amazon]]
-* [[node-red-contrib-viseo-aws|Changelogs#node-red-contrib-viseo-aws]]
-* [[node-red-contrib-viseo-blink|Changelogs#node-red-contrib-viseo-blink]]
-* [[|Changelogs#]]
-* [[|Changelogs#]]
-* [[|Changelogs#]]
-* [[|Changelogs#]]
-* [[|Changelogs#]]
-* [[|Changelogs#]]
-* [[|Changelogs#]]
-* [[|Changelogs#]]
-* [[|Changelogs#]]
+* [[Version 0.1.0|Changelogs#0.1.0]]
+
 ***
 
-# NPM packages
+# Version 0.1.0
 
 ## node-red-contrib-viseo-amazon 
 
