@@ -6,6 +6,9 @@
 
 # Version 0.1.0
 
+## node-red-contrib-viseo-adobe
+? 
+
 ## node-red-contrib-viseo-amazon 
 
 [0.1.0]
@@ -19,6 +22,11 @@
 * **node-aws-lex**: [NLP formatted responses](#nlp-formatted-responses)
 * **node-aws-rekognition**: [VISEO Bot KEY](#VISEO-Bot-KEY) 
 
+## node-red-contrib-viseo-bear
+
+[0.2.0]
+* 
+
 ## node-red-contrib-viseo-blink
 
 [0.2.0]
@@ -31,11 +39,9 @@
 
 ## node-red-contrib-viseo-bot-message
 
-[0.3.0]
+[0.4.0]
 * **bot-send-card**: [VISEO Bot KEY](#VISEO-Bot-KEY)
 * **bot-send-card**: [Context values](#context-values)
-
-[0.4.0]
 * **bot-event**: "Reply" is not available anymore from **bot-event**
 * **bot-event**: Add before-reply event
 * **bot-send-card**: Add before-reply event
@@ -44,6 +50,12 @@
 
 [0.5.0]
 * **bot-wrapper**: moved to node-red-contrib-viseo-bot-wrapper@0.0.1
+
+## node-red-contrib-viseo-chatbase
+[0.1.0]
+
+## node-red-contrib-viseo-credentials
+[0.1.0]
 
 ## node-red-contrib-viseo-dialogflow
 
@@ -58,9 +70,13 @@
 * **server-dialogflow**: compliance with [[Google's new anonymous ID policy | https://developers.google.com/actions/identity/user-info]]
 * **server-dialogflow**: add logging info for incoming intents and outgoing replies
 
+## node-red-contrib-viseo-ethjs
+
+[0.1.0]
+
 ## node-red-contrib-viseo-facebook
 
-[0.2.0] 
+[0.3.0] 
 * **facebook-server**: delete useless `prompt` event handler
 * **facebook-server**: [VISEO Bot KEY](#VISEO-Bot-KEY)
 
@@ -71,7 +87,7 @@
 
 ## node-red-contrib-viseo-file 
 
-[0.3.0]
+[0.4.0]
 * **node-file-xlsx**: [Context values](#context-values)
 
 ## node-red-contrib-viseo-google-actions
@@ -85,6 +101,11 @@
 
 [0.1.0]
 * **google-service-account**: use `googleapis` package
+
+## node-red-contrib-viseo-google-maps
+
+[0.1.0]
+?
 
 ## node-red-contrib-viseo-google-speech
 
@@ -115,6 +136,10 @@
 [0.1.0]
 * **node-inbenta-request**: [VISEO Bot KEY](#VISEO-Bot-KEY)
 * **node-inbenta-request**: [Context values](#context-values)
+
+## node-red-contrib-viseo-log
+
+[0.2.0]
 
 ## node-red-contrib-viseo-loop
 
@@ -170,9 +195,47 @@
 [0.2.0]
 * **node-salesforce-object**: [Context values](#context-values)
 
+## node-red-contrib-viseo-nosql
+
+[0.4.0]
+?
+
+## node-red-contrib-viseo-qrcode
+
+[0.2.0]
+?
+
+## node-red-contrib-viseo-random
+
+[0.3.0]
+?
+
+## node-red-contrib-viseo-recast
+
+[0.2.0]
+?
+
+## node-red-contrib-viseo-repeat
+
+[0.3.0]
+?
+
+## node-red-contrib-viseo-salesforce
+
+[0.2.0]
+?
+
+## node-red-contrib-sarah
+
+[0.2.0]
+
 ## node-red-contrib-search
 
 * **node-object-search**: [Context values](#context-values)
+
+## node-red-contrib-viseo-sensit
+
+[0.1.0]
 
 ## node-red-contrib-viseo-socketio
 
@@ -182,18 +245,28 @@
 * **node-socketio-server**: delete useless `prompt` event handler
 * **node-socketio-server**: change error logs
 
-## node-red-contrib-viseo-socketio
-
 [0.3.0]
 * **node-socketio-server**: moved to node-red-contrib-viseo-bot-socketio (0.0.1)
 
 ## node-red-contrib-viseo-soundex
 
+[0.2.0]
 * **soundex**: [Context values](#context-values)
 
 ## node-red-contrib-viseo-sox
 
+[0.1.0]
 * **node-sox-command**: [Context values](#context-values)
+
+## node-red-contrib-viseo-tokenizer
+
+[0.2.0]
+?
+
+## node-red-contrib-viseo-trello
+
+[0.3.0]
+?
 
 ## node-red-contrib-viseo-wechat
 
