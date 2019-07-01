@@ -1,12 +1,9 @@
 ***
 
-* [[The VBM features|Interface-and-nodes#Discover-VISEO-Bot-Maker]]
-* [[Available nodes|Interface-and-nodes#Available-nodes]]
+* [[Available channels|Interface-and-nodes#Available-channels]]
+* [[Available packages|Interface-and-nodes#available-packages]]
 
 ***
-
-
-# The VBM features
 
 # Available channels
 
