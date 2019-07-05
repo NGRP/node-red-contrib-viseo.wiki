@@ -286,7 +286,9 @@ You might not need to enable the projects feature, especially if you're deployin
 
 You can use the `--disable-projects` argument.
 
-The folder tree is then 
+The folder tree is then the following:
+
+[[images/folder_view_noprojects.png|view no projects]]
 
 The command line is expected to be run from `~/bot/mybot`
 
