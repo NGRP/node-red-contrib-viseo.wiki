@@ -73,7 +73,7 @@ You need to [[start your service|Getting-Started-0.1.0#Start-the-service]] to ac
 
 Go on ```http://localhost:1880``` and use ```demo```/```loremipsum``` as login information.
 
-Because you haven't created your project yet, the UI prompts you to do so.
+Because you haven't created your project yet, the UI prompts you to do so. Also note that you'll be prompted in the command line that the project folder doesn't exist (no such file or directory). There is no reason to worry about it yet since the creation process will create the folder itself.
 
 [[images/Node-RED-UI-noproject.png|No project]]
 
